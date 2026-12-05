@@ -119,3 +119,8 @@ prolific posters whose shorthand the community adopts.)
 - [[people/u-hugbckt|u/hugbckt]]
 - [[people/glenn-loveless|Glenn Loveless]]
 - [[people/kim|Kim]]
+- [[people/u-arcaderehab|u/arcaderehab]]
+- [[people/u-ashbeowulfreturns|u/ashbeowulfreturns]]
+- [[people/joseph-k|Joseph K]]
+- [[people/james-showers|James Showers]]
+- [[people/joe-dean|Joe Dean]]
