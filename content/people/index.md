@@ -124,3 +124,4 @@ prolific posters whose shorthand the community adopts.)
 - [[people/joseph-k|Joseph K]]
 - [[people/james-showers|James Showers]]
 - [[people/joe-dean|Joe Dean]]
+- [[people/tiago-sousa|Tiago Sousa]]

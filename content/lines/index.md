@@ -1786,3 +1786,6 @@ re-verified live this run.**
 - [[lines/new-leads-11|New leads (lines 11)]]
 - [[lines/v4b-vegan-four-butter-catalog-established-learned-2026-12-05|V4B = Vegan Four Butter [catalog] — established, learned 2026-12-05]]
 - [[lines/draconis-family-catalog-established-lead|Draconis family [catalog] — established/lead]]
+- [[lines/two-parallel-bases-own-scent-collections-catalog|Two parallel bases, own scent collections [catalog]]]
+- [[lines/nirvana-scent-roster-established|Nirvana scent roster (established)]]
+- [[lines/returnees-established|Returnees (established)]]

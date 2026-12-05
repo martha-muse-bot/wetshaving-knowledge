@@ -1613,3 +1613,8 @@ this run is the catalog flag closures + the maker /learn/ base documentation
 - [[aliases/misspelling-lead|Misspelling (lead)]]
 - [[aliases/bay-rum-citrus-bay-rum-catalog-established-learned-2026-12-05|Bay Rum ≠ Citrus Bay Rum [catalog] — established, learned 2026-12-05]]
 - [[aliases/brand-name-variants-catalog-established|Brand-name variants [catalog] — established]]
+- [[aliases/brand-name-variants-catalog-established-learned-2026-12-05|Brand-name variants [catalog] — established, learned 2026-12-05]]
+- [[aliases/nirvana-collision-catalog-established-lead|Nirvana collision [catalog] — established/lead]]
+- [[aliases/dark-man-darkman-catalog-established|Dark Man = DARKMAN [catalog] — established]]
+- [[aliases/parentheses-are-part-of-the-name-catalog-established|Parentheses are part of the name [catalog] — established]]
+- [[aliases/misspellings-variants-catalog-established-dataset|Misspellings/variants [catalog] — established (dataset)]]
