@@ -1448,6 +1448,72 @@ cluster to watch.
 **Backlog changes:** 1 resolved ((426)); (389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 2 new narrow leads. Backlog longer by one item net ((389)/(374)/(379) still open, plus the older open items listed in prior run lines).
 **Reporting:** Routine learning per the charter — no report. The (426) resolution is validator guidance (a citation rule + a closed route, no entry changes); the watches are a clean zero-flip run; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
 **Method notes:** (1) A CDX collapse=digest query returns 16 oil captures vs the uncollapsed 17 — the difference is one duplicated 2021-06-12 capture, not a missing capture; always state the collapse flag when citing CDX counts. (2) The diff script's stale "All stores ew -> ex" header line and "ew -> ex" section comments survived two clones because the clone script's replacements targeted only the quoted suffixes and the docstring header — fix the output line + comments in the same pass (done in watch_diff_ex_ey.py). (3) The Black Ship "latest created" recheck line is only informative if read against the snapshot history — the eu run already recorded the Christmas wave, so a bare "still 2026-11-25" in this run is a no-change confirmation, not a new fact; check the prior run lines before treating a recheck value as a finding.
+**Thread pulled:** (c4-narrow-417) BdF balm delist watch, (418) BdF "II" generation launch date, (419) Quattro II contents, (420) BdF Eric's surname + shop founding date — the four narrow leads spun off the (409) BdF status run — plus the standing watch cycle (suffix "ez"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** barbieredifigaro.nl live reads (balm category path=60_74, bundle 1784, homepage, /over-ons, /contact — all HTTP 200); Wayback CDX for the soap category (33 captures 2014-09-03 → 2026-01-16, collapse=digest) + 5 raw id_ capture reads (2014-09-03, 2016-03-19, 2017-02-12, 2018-02-23, 2018-04-27) + Quattro II product-page CDX (2 captures) + 2017-02-12 product-page read (via 2019-08-25 redirect); Wayback CDX for the homepage (first 8 captures) + 2012-01-08 homepage read; B&B 293626 (2012-05-23, firsthand, read live); web searches EN+NL (Eric surname; KvK 08204661; drimble/company-info); watch snapshots suffix "ez" (27 files, all HTTP 200 first attempt after 3 retried 429s — NA p1, TBS, Maggard p1 — ZERO 403s) + programmatic diff ey→ez + rechecks; Wayback CDX ×5 for (389) incl. all-time controls; dataset full-corpus census (sotd_20*_full.json only, 241,714 rows, max thread_date 2026-11-24); TTS + Relic DNS checks (getent hosts + curl).
+
+**Facts added:** lineages.md (this run section [catalog] — (418)/(419) resolutions + (420) partial + (417)/(389)/(374)/(379) rechecks + watches + rechecks); product_lines.md (run section [catalog] — BdF II-generation + Quattro II + shop history); backlog.md (run line; (418)/(419) resolved, (420) partially resolved, (417) rechecked, 2 new narrow leads (430)–(431)); learning_log.md (this entry); evidence note knowledge/work/c417_c418_c419_c420_bdf_followups_2026-11-26.txt; watch snapshots saved to goal hidden_files/watch-snapshots/ — suffix "ez"; fetch script knowledge/work/fetch_watches_ez.sh (+ fetch_ez.log); diff saved to knowledge/work/watch_diff_ey_ez.py + watch_diff_ey_ez.txt; rechecks saved to knowledge/work/c301_watch_rechecks_ez.py + .txt; (389) CDX recheck knowledge/work/c389_recheck_2026-11-26_ez.json; BdF captures knowledge/work/c417_cdx_soapcat.json + c418_soapcat_*.html + c419_cdx_quattro.json + c419_quattro_20190825.html + c420_home_20120108.html + c420_cdx_home.json + bdf_*_2026-11-26.html.
+**Backlog changes:** 2 resolved ((418), (419)); (420) partially resolved (founding bracket pinned, surname still open); (417)/(389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 2 new narrow leads. Backlog longer by zero items net (2 resolved + 1 partial, 2 new leads; (389)/(374)/(379) still open, plus the older open items listed in prior run lines).
+**Reporting:** Routine learning per the charter — no report. The (418)/(419) resolutions are validator guidance (generation brackets + set contents, no entry changes — zero genuine BdF strings in the dataset); the (420) partial pins the shop's founding bracket and the Oct 2011 TFS exclusivity; the watches are two routine sell-outs; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
+**Method notes:** (1) A CDX query can surface a capture a prior run missed — this run's soap-category CDX returned 33 captures incl. 2014-09-03 where the (409) run counted 32 (2016–2026); always re-run CDX when a bracket depends on the earliest capture, and state the collapse flag (collapse=digest here). (2) On an OpenCart category page, the count line ("Weergeven 1 t/m N van in totaal N") is authoritative; the name list is polluted by featured modules site-wide — the 2018-02-23 "Figaro Scheerzeep Combi" is a featured extra, and Quattro II's absence from the names while the count reads 7 IS the delist signal. (3) A product page whose description is one generic line ("Alle 4 geweldige soorten...") can still resolve contents by elimination against the generation's full lineup — but record the elimination reasoning with the fact, never as if the page listed the scents. (4) A 429 on a Shopify products.json fetch retries cleanly to 200 (NA p1, TBS, Maggard p1 this run) — the fetch script's retry + backoff handles it; a 000 with DNS in 198.18.x.x is a sandbox sinkhole, not a site failure.
+**Thread pulled:** (c4-narrow-431) + (411) round 3 + standing watch cycle (suffix "fa") + (389)/(374)/(379) rechecks + (396)/(397)/(398)/(399)/(404)/(421) rechecks + notes-mining.
+**Sources used:** B&B 293626 (2012-05-23, firsthand, read live); B&B 310388 #17 (Eric's TFS lineup post, Oct 27, 2012, read live); B&B 346381 p.2 (2013 firsthand, read live); B&B 396222 + 410011 (search excerpts); B&B 392937 (search excerpt, re-verified verbatim); Wayback CDX + 3 product-page reads (BdF 2015-03-15); live BdF balm category + bundle 1784; watch snapshots suffix "fa" (27 files, all HTTP 200, ZERO 429s on final attempt) + diff ez→fa + rechecks; Wayback CDX ×5 for (389); dataset census (241,714 rows, max 2026-11-24); TTS + Relic DNS checks.
+**Findings (established unless noted):**
+
+**Facts added:** lineages.md (this run section [catalog] — (431) resolution + (411) round 3 + (417)/(389)/(374)/(379) rechecks + watches + rechecks); product_lines.md (run section [catalog] — (431) resolution in full + BdF house-scent profiles + (417)/(389) rechecks + watches); backlog.md (run line; (431) resolved, 2 new narrow leads (432)–(433)); learning_log.md (this entry); evidence note knowledge/work/c431_c411_bdf_samples_elberel_2026-11-26.txt; watch snapshots saved to goal hidden_files/watch-snapshots/ — suffix "fa"; fetch script knowledge/work/fetch_watches_fa.sh (+ fetch_fa.log); diff saved to knowledge/work/watch_diff_ez_fa.py + watch_diff_ez_fa.txt; rechecks saved to knowledge/work/c301_watch_rechecks_fa.py + .txt; (389) CDX recheck knowledge/work/c389_recheck_2026-11-26_fa.json; BdF captures knowledge/work/c431_classico_20150315.html + c431_esclusivo_20150315.html + c431_mistero_20150315.html + bdf_balmcat_2026-11-26.html + bdf_bundle1784_2026-11-26.html.
+**Backlog changes:** 1 resolved ((431)); (411) still open (text-web routes exhausted); (417)/(389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 2 new narrow leads. Backlog longer by one item net ((389)/(374)/(379) still open, plus the older open items listed in prior run lines).
+**Reporting:** Routine learning per the charter — no report. The (431) resolution is validator guidance (a framing correction + two TFS identifications, no entry changes); the (411) round-3 negative closes the text-web route; the watches are one routine sell-out; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
+**Method notes:** (1) A lead's premise can be wrong in a useful way: (431) asked which of the four 2014 BdF scents the May 2012 samples were, but the samples predate the house line and the whole order was TFS — the right answer was "neither; they're TFS scents." Check the premise (order composition + first-evidence dates) before matching. (2) A poster's quoted word ("cannella") is often the scent's name, not just a note — it matched the TFS scent name verbatim. (3) When a diff script writes its output file AND prints to stdout redirected to the same file, verify the file afterward — the print overwrites from offset 0 with identical content here, so the file is intact, but don't assume that; check the header and all sections. (4) A 429 on first attempt across many Shopify stores in one run (8 this run) is rate-limiting, not a wall — the retry + backoff handles it; a 000 with DNS in 198.18.x.x is a sandbox sinkhole, not a site failure.
+**Thread pulled:** (c4-narrow-432) + (c4-narrow-433) + standing watch cycle (suffix "fb") + (389)/(374)/(379) rechecks + (396)/(397)/(398)/(399)/(404)/(421) rechecks + notes-mining.
+**Sources used:** dataset census (241,760 rows, max 2026-11-25); web searches EN+IT; BdF TFS category + balm category + bundle 1784 (live reads); B&B 310388/396222/535789/334948/382280 (search excerpts); catalog_merged shards; watch snapshots "fb" (27 files, all HTTP 200) + diff fa→fb + rechecks; Wayback CDX ×5 for (389); TTS + Relic DNS checks.
+**Findings (established unless noted):**
+
+**Facts added:** lineages.md (this run section [catalog] — (432)/(433) resolutions + (417)/(389)/(374)/(379) rechecks + watches + rechecks); product_lines.md (run section [catalog] — (432)/(433) in full + watches); product_aliases.md (run section [catalog] — Arancio Amaro fold rule); backlog.md (run line; (432)/(433) resolved, 3 new narrow leads (434)–(436)); learning_log.md (this entry); evidence note knowledge/work/c432_c433_tfs_arancio_amaro_2026-11-26.txt; watch snapshots saved to goal hidden_files/watch-snapshots/ — suffix "fb"; fetch script knowledge/work/fetch_watches_fb.sh (+ fetch_fb.log); diff saved to knowledge/work/watch_diff_fa_fb.py + watch_diff_fa_fb.txt; rechecks saved to knowledge/work/c301_watch_rechecks_fb.py + .txt; (389) CDX recheck knowledge/work/c389_recheck_2026-11-26_fb.json; BdF captures knowledge/work/bdf_balmcat_2026-11-26_fb.html + bdf_bundle1784_2026-11-26_fb.html.
+**Backlog changes:** 2 resolved ((432), (433)); (417)/(389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 3 new narrow leads. Backlog longer by one item net ((389)/(374)/(379) still open, plus the older open items listed in prior run lines).
+**Reporting:** Routine learning per the charter — no report. The (432)/(433) resolutions are validator guidance (fold rules + a confirmation, no entry changes); the watches are two Black Ship bowl re-publishes + one routine sell-out; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
+**Method notes:** (1) A retailer's own short product title (BdF's "Arancio Amaro Forte" balm) can settle a shortening question faster than any forum thread — check the retailer's category page for the short form before weighing poster usage. (2) An irritation-thread post naming the product + its active ingredient ("straight up cinnamon") is a firsthand identity proof, not just a scent note. (3) The fetch script's curl has no --max-time; a stalled 429-retry can sit silent for minutes — this run's fetch took ~11.6 min (BattleBros attempt 1 hung ~3 min). Consider adding --max-time 60 to the fetch function on the next script clone.
+**Thread pulled:** (c4-narrow-434) Black Ship shaving bowls — dataset strings?; (435) TFS Cannella jar-label read; (436) the 2017 whollykaw "TFS Arancio Amaro" string's catalog cluster — plus the standing watch cycle (suffix "fc"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** dataset full-corpus censuses (sotd_20*_full.json only, 241,760 rows, max thread_date 2026-11-25); Black Ship fb watch snapshot (bowl lineup) + Wayback CDX for /products/shaving-bowl; B&B 310388 #17 + B&B 396222 full thread (read live via browser.open); BdF TFS category + products 1772/1785/1788 (fetched live); catalog.db + catalog_merged/soap.json + matched_2017.json; watch snapshots suffix "fc" (27 files, all HTTP 200, ZERO 429s on final attempt — 4 first-attempt 429s retried clean) + programmatic diff fb→fc + rechecks; Wayback CDX ×5 for (389) incl. all-time controls; TTS + Relic DNS checks (getent hosts + curl).
+**Findings (established unless noted):**
+
+**Facts added:** lineages.md (this run section [catalog]); product_aliases.md (run section [catalog] — bowls + jar-label + mis-route in full); backlog.md (run line; (434)/(436) resolved, (435) narrowed, 2 new narrow leads (437)–(438)); learning_log.md (this entry); evidence note knowledge/work/c434_c435_c436_blackship_bowls_tfs_2026-11-26.txt; watch snapshots saved to goal hidden_files/watch-snapshots/ — suffix "fc"; fetch script knowledge/work/fetch_watches_fc.sh (+ fetch_fc.log, --max-time 60 added); diff saved to knowledge/work/watch_diff_fb_fc.py + watch_diff_fb_fc.txt; rechecks saved to knowledge/work/c301_watch_rechecks_fc.py + .txt; (389) CDX recheck knowledge/work/c389_recheck_2026-11-26_fc.json; BdF captures knowledge/work/bdf_balmcat_2026-11-26_fc.html + bdf_bundle1784_2026-11-26_fc.html + bdf_tfs_cat_2026-11-26.html + bdf_tfs_1772/1785/1788.html.
+**Backlog changes:** 2 resolved ((434), (436)); (435) narrowed (direct label read still open); (417)/(389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 2 new narrow leads. Backlog longer by zero items net ((389)/(374)/(379) still open, plus the older open items listed in prior run lines).
+**Reporting:** Routine learning per the charter — no report. The (434)/(436) resolutions are validator guidance (no-entry verdict + a one-row match re-route); the (435) narrowing leaves the jar-label photo route open; the watches are one routine sell-out; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
+**Method notes:** (1) A first-pass regex can return 0 on visible matches — "Shaving Bowl** - Black Ship" defeats `[\|\*\-]*` because the space precedes the dash; use `.{0,12}` between the field label and the brand when the template punctuation varies, and sanity-check a known-positive row before trusting a zero. (2) The Black Ship "latest created" recheck line is only informative against snapshot history — the Nov 25 21:43 Duo was already reported in the et→eu re-listing wave, so "still 2026-11-25" here is a no-change confirmation, not a new product; check prior run lines before treating a recheck value as a finding. (3) A retailer's category copy can narrow a label question without settling it: BdF writes "Arancio Amaro" as the scent name, which proves the short form is the current retail name — but retailer titling is not a label transcription, so the jar-label question stays open until a photo read lands. (4) The fetch's --max-time 60 did not shorten the ~11.6 min fetch — the 15s sleeps × 27 fetches dominate; a stalled 429-retry is the only thing it guards against.
+**Thread pulled:** (c4-narrow-437) TFS Intenso → Forte rename — date + whether "Cannella e" was dropped by the maker at the rename; (438) TFS "Forte" vs "Linea Intenso Nuovo" — is Forte the renamed original Intenso line with Nuovo as the new line? — plus the standing watch cycle (suffix "fd"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** B&B 428466 full thread (published 2014-10-25, read live via browser.open); B&B 410011 full thread (published 2014-06-26, read live); B&B 310388 #17 (Eric's Oct 27, 2012 lineup) + B&B 295082 (2013 "Bergamotto Neroli Intenso" dure) via prior runs; Wayback CDX barbieredifigaro.nl/tcheon-fung-sing-203356736 (collapse=digest, 43 captures 2014-08-19 → 2026-04-20) + 11 raw id_ capture reads (2014-08-19, 2015-01-09, 2015-03-15, 2016-03-19, 2017-02-12, 2018-02-23, 2018-04-28, 2019-08-25, 2021-01-26, 2023-01-27, 2024-05-18); live BdF TFS category page (bdf_tfs_cat_2026-11-26.html, fc run) + balm category + bundle 1784 (fd recheck); dataset full-corpus census (sotd_20*_full.json only, 241,760 rows, max thread_date 2026-11-25); watch snapshots suffix "fd" (27 files, all HTTP 200, 8 first-attempt 429s retried clean) + programmatic diff fc→fd + rechecks; Wayback CDX ×6 for (389) incl. all-time controls; TTS + Relic DNS checks (getent hosts + curl).
+**Findings (established unless noted):**
+
+**Facts added:** lineages.md (this run section [catalog]); product_lines.md (run section [catalog] — Intenso line structure); product_aliases.md (run section [catalog] — Forte/Originale/Nuovo fold rules); backlog.md (run line; (437)/(438) resolved, 3 new narrow leads (439)–(441)); learning_log.md (this entry); evidence note knowledge/work/c437_c438_tfs_forte_nuovo_2026-11-26.txt; watch snapshots saved to goal hidden_files/watch-snapshots/ — suffix "fd"; fetch script knowledge/work/fetch_watches_fd.sh (+ fetch_fd.log); diff saved to knowledge/work/watch_diff_fc_fd.py + watch_diff_fc_fd.txt; rechecks saved to knowledge/work/c301_watch_rechecks_fd.py + .txt; (389) CDX recheck knowledge/work/c389_recheck_2026-11-26_fd.json; BdF captures knowledge/work/c437_tfs_cat_20140819.html + c437_tfs_cat_20150109.html + c437_tfs_cat_20150315.html + c437_tfs_cat_20160319.html + c437_tfs_cat_20170212.html + c437_tfs_cat_20180223.html + c437_tfs_cat_20180428.html + c437_tfs_cat_20190825.html + c437_tfs_cat_20210126.html + c437_tfs_cat_20230127.html + c437_tfs_cat_20240518.html + bdf_balmcat_2026-11-26_fd.html + bdf_bundle1784_2026-11-26_fd.html; notes-mining knowledge/work/c388_notes_mining_fd.py.
+**Backlog changes:** 2 resolved ((437), (438)); (435) narrowed further (jar-label verbatim still open); (417)/(389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 3 new narrow leads. Backlog longer by one item net ((389)/(374)/(379) still open, plus the older open items listed in prior run lines).
+**Reporting:** Routine learning per the charter — no report. The (437)/(438) resolutions are validator guidance (two premise corrections + line-structure rules, no entry changes — the Cannella entry itself is still to be created); the watches are one routine sell-out; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
+**Method notes:** (1) A lead's premise can be wrong in a useful way — twice in one run: (437) asked for an "Intenso → Forte rename" date and (438) assumed Forte was the renamed line, but the evidence says Forte is a version suffix and Originale is the line rename; check the premise against the naming evidence (line names vs product suffixes) before dating. (2) A full-page case-insensitive count of a dropped word ("cannella" = 0) on a dated capture is a clean delist proof — state the count, the capture date, and the scope (whole page) with the bracket. (3) The diff-script clone needs the suffix order right: replace the NEW suffix first, then the OLD one — a double-sed in the wrong order collapses both to the new suffix (caught and fixed before running). (4) A 429 on first attempt across many Shopify stores in one run (8 this run) is rate-limiting, not a wall — the retry + backoff handles it; a 000 with DNS in 198.18.x.x is a sandbox sinkhole, not a site failure.
+**Thread pulled:** (439) Nuovo soap launch/delist brackets; (440) Linea Intenso Plus combo contents + dates; (441) TFS lines beyond BdF (Mattino/Pomeriggio/Sera, Forti Sensazioni 70, One Shot LE EdT) — plus the standing watch cycle (suffix "fe"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** Wayback CDX + 20 capture reads (BdF TFS main category 2014–2024; Nuovo sub-category path=52_88, 7 captures 2019–2024; Forti Sensazioni sub-category path=52_81, 3 captures 2016/2023/2026; product pages 1319 Pomeriggio + 1466 Tabacum soap, 2025-02-10; CDX for products 1318/1319/1320/1353/1465/1466/1658); live BdF TFS page 2026-11-26 (fc-run capture); The English Shaving Company TFS brand pages (search excerpts); B&B 410011 #12 (Eric, six pre-shaves); dataset full-corpus census (sotd_20*_full.json only, 241,760 rows, max thread_date 2026-11-25); watch snapshots suffix "fe" (27 files, all HTTP 200, 8 first-attempt 429s retried clean) + programmatic diff fd→fe + rechecks; Wayback CDX ×6 for (389) incl. all-time controls; TTS + Relic DNS checks.
+**Findings (established unless noted):**
+
+**Facts added:** lineages.md (this run section [catalog]); product_lines.md (run section [catalog]); product_aliases.md (run section [catalog]); backlog.md (run line); learning_log.md (this entry); evidence note knowledge/work/c439_c440_c441_tfs_nuovo_plus_smalltubs_2026-11-26.txt; watch snapshots saved to goal hidden_files/watch-snapshots/ — suffix "fe"; fetch script knowledge/work/fetch_watches_fe.sh (+ fetch_fe.log); diff saved to knowledge/work/watch_diff_fd_fe.py + watch_diff_fd_fe.txt; rechecks saved to knowledge/work/c301_watch_rechecks_fe.py + .txt; (389) CDX recheck knowledge/work/c389_recheck_2026-11-26_fe.json (+ c389_recheck_fe.py); BdF captures knowledge/work/c439_cdx_tfs.json + c439_tfs_cat_20220120/20220704.html + c439_cdx_nuovo.json + c439_nuovo_cat_20190825/20210126/20220120/20220704/20230329/20240224/20240518.html + c439_cdx_1353/1465/1466.json + c440_tfs_cat_20170726/20171026/20171028.html + c441_cdx_forti.json + c441_forti_cat_20160319/20230329/20260116.html + c441_cdx_1318/1319/1658.json + c441_pomeriggio_20250210.html + c441_tabacum_20250210.html + bdf_balmcat_2026-11-26_fe.html + bdf_bundle1784_2026-11-26_fe.html; notes-mining knowledge/work/c388_notes_mining_fe.py.
+**Backlog changes:** 3 resolved ((439), (440), (441)); (417)/(389)/(374)/(396)/(397)/(398)/(399)/(404)/(421) rechecked; (379) not yet due; 5 new narrow leads (442)–(446). Backlog longer by two items net ((389)/(374)/(379) still open, plus the older open items listed in prior run lines).
+**Reporting:** Routine learning per the charter — no report. The (439)/(440)/(441) resolutions are validator guidance (delist brackets + fold rules + two premise corrections, no entry changes — the Cannella entry itself is still to be created); the watches are one routine restock; the TTS/Relic unreachability is a sandbox DNS-sinkhole reading, not a site-death signal; no catalog event this run.
+**Method notes:** (1) A lead's premise can be wrong in a useful way — three times in one run: (439)'s launch bracket and (440)'s first-seen date were both main-category page-1 artifacts (page 1 shows 30 of N), and (440)'s "Alle 6 preshaves" gloss was about the pre-shave line, not the Plus combo. Check the premise against the sub-category page (count line = grid count) and against what the quoted source actually describes. (2) On an OpenCart category page, the h4 product grid is authoritative and the link-regex extraction is NOT — it missed the Mandarino soap link whose href form differs; always cross-check the grid count against the h4 count. (3) A CDX `[]` (empty array, no header) is a valid zero-result answer, not a failure — distinguish it from an empty-reply failure. (4) Prefer the full-URL CDX form over the urlkey form — the urlkey form failed once this run while the full-URL form worked throughout.
+
+**Facts added:** lineages.md (this run section [catalog]); product_lines.md (run section [catalog]); product_aliases.md (run section [catalog]); backlog.md (run line); learning_log.md (this entry).
+**Thread pulled:** (447) Mastro Miche / TFS OEM relationship — map the maker link before validators meet the 47+ Mastro Miche rows; (319) the "mastro-miche-15-30" fragment — plus the standing watch cycle (suffix "fg"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** dataset full-corpus census (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25); TESC live pages 2026-11-26 (Mastro Miche Serendipity product page; TFS brand page 14 items; Annuendo product page; Mastro Miche brand page ow_brand=518); B&B 568241 p.4012 (Kaldane, Code 24-11, read live), B&B 128392 #15,725 (3017, Feb 2016), B&B 622889 p.225 (preshave firsthand), B&B 310894 p.62 (Rive Gauche stick firsthand), B&B 666073 (permanent-soaps list); HairMaker.gr brand 523 + search excerpts; cuchilleriamoreno Serendipity page; Glowpedia / Fendrihan / Parfumerie d'Aquitaine (Panama 1924 / Boellis family); EU trademark BOELLIS EUTM 019207551; watch snapshots suffix "fg" + programmatic diff ff→fg + rechecks; TTS + Relic DNS checks.
+**Findings (established unless noted):**
+
+**Thread pulled:** (456) TFS 'I Personaggi' range — other characters? — plus the standing watch cycle (suffix "fh"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** TESC Annuendo product page (browser.open, live 2026-11-26); TESC TFS brand page (17 products); BdF TFS manufacturer page (live curl 2026-11-26, limit=100, work/bdf_tfs_cat_2026-11-26_fh.html); shaving.ie TFS page (curl 200); web searches EN+IT ("Personaggi" + TFS; "I Personaggi" Tcheon; Italian Barber Figaro TFS); Wayback CDX (http form) + the sole tcheonfungsing.com capture read (work/c456_tfs_cdx.json, work/c456_tfs_home_20241116.html); dataset full-corpus census (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25); watch snapshots suffix "fh" + programmatic diff fg→fh + rechecks; TTS + Relic DNS checks.
+
+**Thread pulled:** (464) TFS 75th Witch Hazel & Oak + the founding-year sub-question; (465) Paola Barile relationship — plus the standing watch cycle (suffix "fi"), the (389)/(374)/(379) rechecks, (396)/(397)/(398)/(399)/(404)/(421) rechecks, and notes-mining.
+**Sources used:** La Barbería Shop 75th product page (browser.open + raw HTML, live 2026-11-27) + YOLO page; B&B Overlooked Soaps 639509 #95; TESC Credenal product page (browser.open, live 2026-11-27) + TESC brand page; Wayback CDX (http form) for the 80th Super Safety Razors page, TESC Credenal page, mijnbaard.nl 80th page; Sharpologist Classic Almond review (2024-09-20); Nordic Shaving + B&B Divino 561844 (maker "About TFS" text); dataset full-corpus census (241,760 rows, max 2026-11-25); catalog shard check; watch snapshots suffix "fi" (27 files, all HTTP 200) + programmatic diff fh→fi + rechecks; CDX ×6 for (389); TTS + Relic DNS checks.
+**Findings (established unless noted):**
+
+**Sources used:** La Barbería Shop 80th aftershave page (browser.open, live 2026-11-27) + 80th soap page (related-products rail) + La Barbería TFS category page (30 items, 24 shown) + raw HTML of both 80th pages (PrestaShop date_add/date_upd); mijnbaard.nl 80th soap page (browser.open, live 2026-11-27) + live aftershave category + Wayback CDX prefix for mijnbaard aftershaves (106 URLs); Super Safety Razors 80th page (search excerpts; products.json 404 — not Shopify); TESC Credenal page (browser.open, live 2026-11-27); Wayback CDX (http form) for the 75th La Barbería page (exact, www, 1132-prefix — all empty); dataset full-corpus census (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25); catalog shard check (catalog_merged/*.json); watch snapshots suffix "fj" (27 files, all HTTP 200) + programmatic diff fi→fj + rechecks; CDX for (389); TTS + Relic DNS checks.
+
+**Sources used:** La Barbería Shop 80th aftershave page (browser.open, live re-read 2026-11-27); mijnbaard.nl TFS Aftershave 80 Anniversary page (browser.open, live 2026-11-27); web searches (EN/ES/IT) for a second 80th aftershave listing incl. Barbieri Uniti + SSR; dataset full-corpus census (241,760 rows, max 2026-11-25); watch snapshots suffix "fk" (27 files) + programmatic diff fj→fk + rechecks; CDX for (389); TTS + Relic DNS checks.
+
+**Thread pulled:** (478) B&M storefront return watch — first daily recheck after the Dec 1 emptying; plus the standing watch cycle (suffix fm), the (471)/(389)/(374) rechecks, the B&M hand-body retailer leg (235)/(239)/(259)/(421) deferred from the 21:06 run, and notes-mining.
+**Sources used:** Watch snapshots suffix fm (27 files, goal hidden_files/watch-snapshots/, all HTTP 200, one 429 on CL retried clean) + programmatic diff fl→fm + rechecks; web search for a B&M store announcement (no hit); dataset full-corpus census (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25); TTS/Relic DNS checks (getent hosts + curl).
 
 ## Lineages
 
@@ -2910,3 +2976,227 @@ cluster to watch.
 - [[lineages/rechecks-12|Rechecks (lineages 11)]]
 - [[lineages/dataset-9|DATASET (lineages 6)]]
 - [[lineages/new-narrow-leads-16|NEW NARROW LEADS (lineages 15)]]
+- [[lineages/c4-narrow-417-rechecked|(c4-narrow-417) RECHECKED]]
+- [[lineages/c4-narrow-418-resolved|(c4-narrow-418) RESOLVED]]
+- [[lineages/c4-narrow-419-resolved-quattro-ii-the-four-ii-generation-soaps-catalog|(c4-narrow-419) RESOLVED — Quattro II = the four II-generation soaps [catalog]]]
+- [[lineages/c4-narrow-420-partially-resolved|(c4-narrow-420) PARTIALLY RESOLVED]]
+- [[lineages/c4-narrow-389-rechecked-still-open-7|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 6)]]
+- [[lineages/c4-narrow-374-rechecked-zero-genuine-ah-uses-stands-4|(c4-narrow-374) RECHECKED — zero genuine AH uses (stands) (lineages 3)]]
+- [[lineages/c4-narrow-379-rechecked-not-yet-due-4|(c4-narrow-379) RECHECKED — NOT YET DUE (lineages 3)]]
+- [[lineages/watches-two-routine-sell-outs-ey-ez|Watches — two routine sell-outs (ey→ez)]]
+- [[lineages/rechecks-13|Rechecks (lineages 12)]]
+- [[lineages/dataset-10|DATASET (lineages 7)]]
+- [[lineages/new-narrow-leads-17|NEW NARROW LEADS (lineages 16)]]
+- [[lineages/c4-narrow-431-resolved-catalog|(c4-narrow-431) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-411-still-open-text-web-routes-exhausted-catalog|(c4-narrow-411) STILL OPEN — text-web routes EXHAUSTED [catalog]]]
+- [[lineages/c4-narrow-417-rechecked-bdf-balm-line-still-in-clearance|(c4-narrow-417) RECHECKED — BdF balm line still in clearance]]
+- [[lineages/c4-narrow-389-rechecked-still-open-8|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 7)]]
+- [[lineages/watches-one-routine-sell-out-ez-fa|Watches — ONE routine sell-out (ez→fa)]]
+- [[lineages/rechecks-14|Rechecks (lineages 13)]]
+- [[lineages/dataset-11|DATASET (lineages 8)]]
+- [[lineages/new-narrow-leads-18|NEW NARROW LEADS (lineages 17)]]
+- [[lineages/c4-narrow-432-resolved-catalog|(c4-narrow-432) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-433-resolved-catalog|(c4-narrow-433) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-417-rechecked-bdf-balm-line-still-in-clearance-2|(c4-narrow-417) RECHECKED — BdF balm line still in clearance (lineages)]]
+- [[lineages/c4-narrow-389-rechecked-still-open-9|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 8)]]
+- [[lineages/watches-black-ship-bowls-one-na-sell-out-fa-fb|Watches — Black Ship bowls + one NA sell-out (fa→fb)]]
+- [[lineages/rechecks-15|Rechecks (lineages 14)]]
+- [[lineages/dataset-12|DATASET (lineages 9)]]
+- [[lineages/new-narrow-leads-19|NEW NARROW LEADS (lineages 18)]]
+- [[lineages/c4-narrow-434-resolved-catalog|(c4-narrow-434) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-435-narrowed-not-settled-catalog|(c4-narrow-435) NARROWED, not settled [catalog]]]
+- [[lineages/c4-narrow-436-resolved-catalog|(c4-narrow-436) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-417-rechecked-2|(c4-narrow-417) RECHECKED (lineages)]]
+- [[lineages/c4-narrow-389-rechecked-still-open-10|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 9)]]
+- [[lineages/c4-narrow-374-rechecked|(c4-narrow-374) RECHECKED]]
+- [[lineages/c4-narrow-379-rechecked-not-yet-due-5|(c4-narrow-379) RECHECKED — NOT YET DUE (lineages 4)]]
+- [[lineages/watches-one-routine-sell-out-fb-fc|Watches — ONE routine sell-out (fb→fc)]]
+- [[lineages/rechecks-16|Rechecks (lineages 15)]]
+- [[lineages/dataset-13|DATASET (lineages 10)]]
+- [[lineages/new-narrow-leads-20|NEW NARROW LEADS (lineages 19)]]
+- [[lineages/c4-narrow-437-resolved-premise-corrected-then-settled-catalog|(c4-narrow-437) RESOLVED — premise corrected, then settled [catalog]]]
+- [[lineages/cannella-e-drop-bracket-pinned-2014-06-28-2014-08-19-catalog|"Cannella e" DROP — bracket pinned (2014-06-28, 2014-08-19] [catalog]]]
+- [[lineages/c4-narrow-438-resolved-premise-corrected-the-same-way-catalog|(c4-narrow-438) RESOLVED — premise corrected the same way [catalog]]]
+- [[lineages/c4-narrow-417-rechecked-3|(c4-narrow-417) RECHECKED (lineages 2)]]
+- [[lineages/c4-narrow-389-rechecked-still-open-11|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 10)]]
+- [[lineages/c4-narrow-374-rechecked-2|(c4-narrow-374) RECHECKED (lineages)]]
+- [[lineages/c4-narrow-379-rechecked-not-yet-due-6|(c4-narrow-379) RECHECKED — NOT YET DUE (lineages 5)]]
+- [[lineages/watches-one-routine-sell-out-fc-fd|Watches — ONE routine sell-out (fc→fd)]]
+- [[lineages/rechecks-17|Rechecks (lineages 16)]]
+- [[lineages/dataset-14|DATASET (lineages 11)]]
+- [[lineages/new-narrow-leads-21|NEW NARROW LEADS (lineages 20)]]
+- [[lineages/tfs-founding-catalog|TFS founding [catalog]]]
+- [[lineages/c4-narrow-439-resolved-catalog|(c4-narrow-439) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-440-resolved-catalog|(c4-narrow-440) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-441-resolved-catalog|(c4-narrow-441) RESOLVED [catalog]]]
+- [[lineages/c4-narrow-417-rechecked-4|(c4-narrow-417) RECHECKED (lineages 3)]]
+- [[lineages/c4-narrow-389-rechecked-still-open-12|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 11)]]
+- [[lineages/c4-narrow-374-rechecked-3|(c4-narrow-374) RECHECKED (lineages 2)]]
+- [[lineages/c4-narrow-379-rechecked-not-yet-due-7|(c4-narrow-379) RECHECKED — NOT YET DUE (lineages 6)]]
+- [[lineages/watches-one-restock-fd-fe|Watches — ONE restock (fd→fe)]]
+- [[lineages/rechecks-18|Rechecks (lineages 17)]]
+- [[lineages/dataset-15|DATASET (lineages 12)]]
+- [[lineages/new-narrow-leads-22|NEW NARROW LEADS (lineages 21)]]
+- [[lineages/tfs-founding-date-internal-contradiction-noted-catalog|TFS founding date — internal contradiction noted [catalog]]]
+- [[lineages/tfs-as-oem-lead-single-community-source-catalog|TFS as OEM (LEAD, single community source) [catalog]]]
+- [[lineages/mastro-miche-catalog|Mastro Miche [catalog]]]
+- [[lineages/tfs-retail-channel-note-catalog|TFS retail-channel note [catalog]]]
+- [[lineages/mastro-miche-catalog-2|Mastro Miche [catalog] (lineages)]]
+- [[lineages/tfs-manufactures-for-mastro-miche-catalog|TFS manufactures for Mastro Miche [catalog]]]
+- [[lineages/annuendo-is-a-tfs-product-not-a-mastro-miche-product-catalog|Annuendo is a TFS product, NOT a Mastro Miche product [catalog]]]
+- [[lineages/code-24-11-catalog|Code 24-11 [catalog]]]
+- [[lineages/line-map-retail-live-2026-11-26-catalog|Line map, retail live 2026-11-26 [catalog]]]
+- [[lineages/dataset-census-catalog-3|Dataset census [catalog] (lineages 2)]]
+- [[lineages/c4-narrow-319-resolved-catalog|(c4-narrow-319) RESOLVED [catalog]]]
+- [[lineages/fold-rules-catalog|Fold rules [catalog]]]
+- [[lineages/watches-ff-fg|Watches (ff→fg)]]
+- [[lineages/rechecks-19|Rechecks (lineages 18)]]
+- [[lineages/dataset-16|DATASET (lineages 13)]]
+- [[lineages/new-narrow-leads-23|NEW NARROW LEADS (lineages 22)]]
+- [[lineages/c4-narrow-456-resolved-i-personaggi-is-single-member-attested-catalog|(c4-narrow-456) RESOLVED — 'I Personaggi' is single-member-attested [catalog]]]
+- [[lineages/tfs-maker-site-parked-catalog|TFS maker site — parked [catalog]]]
+- [[lineages/tfs-as-oem-lead-strengthened-not-yet-promoted-catalog|TFS as OEM — lead STRENGTHENED (not yet promoted) [catalog]]]
+- [[lineages/paola-barile-as-current-maker-second-attestation-catalog|Paola Barile as current maker — second attestation [catalog]]]
+- [[lineages/new-narrow-lead-c4-narrow-465|NEW NARROW LEAD (c4-narrow-465)]]
+- [[lineages/founding-year-tension-third-1945-witness-pin-unchanged-catalog|Founding-year tension — third 1945 witness, pin unchanged [catalog]]]
+- [[lineages/c4-narrow-316-figaro-as-tfs-made-still-a-lead-bar-unchanged-catalog|(c4-narrow-316) Figaro-as-TFS-made — STILL A LEAD, bar unchanged [catalog]]]
+- [[lineages/tfs-founding-year-corrected-to-1945-catalog|TFS founding year — CORRECTED to 1945 [catalog]]]
+- [[lineages/c4-narrow-464-resolved-tfs-75th-witch-hazel-and-oak-catalog|(c4-narrow-464) RESOLVED — TFS 75th Witch Hazel & Oak [catalog]]]
+- [[lineages/c4-narrow-465-resolved-paola-barile-is-the-granddaughter-catalog|(c4-narrow-465) RESOLVED — Paola Barile is the granddaughter [catalog]]]
+- [[lineages/tfs-80th-anniversary-second-retailer-aftershave-lead-catalog|TFS 80th anniversary — second retailer + aftershave lead [catalog]]]
+- [[lineages/c4-narrow-389-rechecked-still-open-13|(c4-narrow-389) RECHECKED — STILL OPEN (lineages 12)]]
+- [[lineages/c4-narrow-374-rechecked-4|(c4-narrow-374) RECHECKED (lineages 3)]]
+- [[lineages/c4-narrow-379-rechecked-not-yet-due-8|(c4-narrow-379) RECHECKED — NOT YET DUE (lineages 7)]]
+- [[lineages/watches-zero-availability-flips-fh-fi|Watches — ZERO availability flips (fh→fi)]]
+- [[lineages/rechecks-20|Rechecks (lineages 19)]]
+- [[lineages/dataset-17|DATASET (lineages 14)]]
+- [[lineages/new-narrow-leads-24|NEW NARROW LEADS (lineages 23)]]
+- [[lineages/c4-narrow-466-resolved-tfs-80th-anniversary-aftershave-is-real-catalog|(c4-narrow-466) RESOLVED — TFS 80th Anniversary aftershave is REAL [catalog]]]
+- [[lineages/tfs-80th-launch-month-pinned-june-2025-catalog|TFS 80th launch month PINNED — June 2025 [catalog]]]
+- [[lineages/c4-narrow-467-resolved-as-a-negative|(c4-narrow-467) RESOLVED as a negative]]
+- [[lineages/c4-narrow-468-not-confirmed-credenal-2021-still-rests-on-arithmetic-only|(c4-narrow-468) NOT confirmed — Credenal 2021 still rests on arithmetic only]]
+- [[lineages/389-rechecked-still-open|(389) RECHECKED — STILL OPEN]]
+- [[lineages/374-rechecked|(374) RECHECKED]]
+- [[lineages/379-rechecked-not-yet-due|(379) RECHECKED — NOT YET DUE]]
+- [[lineages/watches-one-flip-only-fi-fj|Watches — ONE flip only (fi→fj)]]
+- [[lineages/rechecks-21|Rechecks (lineages 20)]]
+- [[lineages/dataset-18|DATASET (lineages 15)]]
+- [[lineages/new-narrow-leads-25|NEW NARROW LEADS (lineages 24)]]
+- [[lineages/c4-narrow-472-resolved-80th-aftershave-scent-pyramid-the-soaps-catalog|(c4-narrow-472) RESOLVED — 80th aftershave scent pyramid = the soap's [catalog]]]
+- [[lineages/c4-narrow-471-rechecked-still-zero-tfs-80th-aftershave-rows|(c4-narrow-471) RECHECKED — still ZERO TFS 80th aftershave rows]]
+- [[lineages/389-rechecked-still-open-2|(389) RECHECKED — STILL OPEN (lineages)]]
+- [[lineages/374-rechecked-2|(374) RECHECKED (lineages)]]
+- [[lineages/379-rechecked-not-yet-due-2|(379) RECHECKED — NOT YET DUE (lineages)]]
+- [[lineages/watches-one-flip-only-fj-fk|Watches — ONE flip only (fj→fk)]]
+- [[lineages/rechecks-22|Rechecks (lineages 21)]]
+- [[lineages/dataset-19|DATASET (lineages 16)]]
+- [[lineages/new-narrow-leads-26|NEW NARROW LEADS (lineages 25)]]
+- [[lineages/379-resolved|(379) RESOLVED]]
+- [[lineages/barrister-and-mann-maker-storefront-emptied|Barrister and Mann maker storefront EMPTIED]]
+- [[lineages/399-reversed-shear-revival-scott-street-is-back-at-maggard|(399) REVERSED — Shear Revival Scott Street is BACK at Maggard]]
+- [[lineages/398-partially-reversed-chiseled-face-back-at-maggard-as-samples-only|(398) PARTIALLY REVERSED — Chiseled Face back at Maggard as SAMPLES only]]
+- [[lineages/black-ship-endgame-final-christmas-voyage-push|Black Ship endgame — "Final Christmas Voyage" push]]
+- [[lineages/watches-b-and-m-is-the-event-rest-routine|Watches — B&M is the event; rest routine]]
+- [[lineages/rechecks-23|Rechecks (lineages 22)]]
+- [[lineages/dataset-20|DATASET (lineages 17)]]
+- [[lineages/new-narrow-leads-27|NEW NARROW LEADS (lineages 26)]]
+- [[lineages/478-b-and-m-storefront-return-watch-not-returned-catalog|(478) B&M storefront return watch — NOT RETURNED [catalog]]]
+- [[lineages/black-ship-marley-re-listed-hours-after-its-delist|Black Ship — Marley re-listed hours after its delist]]
+- [[lineages/471-rechecked-still-zero-tfs-80th-aftershave-rows|(471) RECHECKED — still ZERO TFS 80th aftershave rows]]
+- [[lineages/389-rechecked-still-open-3|(389) RECHECKED — STILL OPEN (lineages 2)]]
+- [[lineages/374-rechecked-3|(374) RECHECKED (lineages 2)]]
+- [[lineages/468-not-rechecked|(468) NOT rechecked]]
+- [[lineages/235-239-259-421-b-and-m-hand-body-soaps|(235)/(239)/(259)/(421) B&M hand-body soaps]]
+- [[lineages/watches-two-routine-flips-only-fl-fm|Watches — two routine flips only (fl→fm)]]
+- [[lineages/rechecks-24|Rechecks (lineages 23)]]
+- [[lineages/dataset-21|DATASET (lineages 18)]]
+- [[lineages/new-narrow-leads-28|NEW NARROW LEADS (lineages 27)]]
+- [[lineages/barbieri-uniti-tfs-catalog|Barbieri Uniti / TFS [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog|(478) B&M storefront NOT returned [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-2|(478) B&M storefront NOT returned [catalog] (lineages)]]
+- [[lineages/tfs-bu-catalog|TFS/BU [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-3|(478) B&M storefront NOT returned [catalog] (lineages 2)]]
+- [[lineages/tfs-retail-catalog|TFS retail [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-4|(478) B&M storefront NOT returned [catalog] (lineages 3)]]
+- [[lineages/tfs-bu-catalog-2|TFS/BU [catalog] (lineages)]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-5|(478) B&M storefront NOT returned [catalog] (lineages 4)]]
+- [[lineages/tfs-bu-catalog-3|TFS/BU [catalog] (lineages 2)]]
+- [[lineages/tfs-retail-catalog-2|TFS retail [catalog] (lineages)]]
+- [[lineages/almond-figaro-q-and-a-lead-catalog|Almond/Figaro Q&A (LEAD) [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-6|(478) B&M storefront NOT returned [catalog] (lineages 5)]]
+- [[lineages/event-to-retail-promotion-catalog|Event-to-retail promotion [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-7|(478) B&M storefront NOT returned [catalog] (lineages 6)]]
+- [[lineages/stirling-batch-catalog-established|Stirling batch [catalog] (established)]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-8|(478) B&M storefront NOT returned [catalog] (lineages 7)]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-9|(478) B&M storefront NOT returned [catalog] (lineages 8)]]
+- [[lineages/478-b-and-m-storefront-catalog-lead|(478) B&M storefront [catalog] (lead)]]
+- [[lineages/tfs-anniversary-arithmetic-catalog-lead|TFS anniversary arithmetic [catalog] (lead)]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-10|(478) B&M storefront NOT returned [catalog] (lineages 9)]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-11|(478) B&M storefront NOT returned [catalog] (lineages 10)]]
+- [[lineages/tfs-retailer-ean-routes-catalog|TFS retailer EAN routes [catalog]]]
+- [[lineages/478-b-and-m-storefront-not-returned-catalog-12|(478) B&M storefront NOT returned [catalog] (lineages 11)]]
+- [[lineages/tfs-retailer-ean-routes-catalog-2|TFS retailer EAN routes [catalog] (lineages)]]
+- [[lineages/478-b-and-m-storefront-not-returned-weaker-route-catalog|(478) B&M storefront NOT returned (weaker route) [catalog]]]
+- [[lineages/tfs-ean-routes-catalog|TFS EAN routes [catalog]]]
+- [[lineages/tfs-ean-routes-catalog-2|TFS EAN routes [catalog] (lineages)]]
+- [[lineages/478-b-and-m-storefront-no-return-signal-catalog|(478) B&M storefront no return signal [catalog]]]
+- [[lineages/478-b-and-m-not-returned-catalog-established-products-json-live-2026-12-03|(478) B&M NOT returned [catalog] (established, products.json live 2026-12-03)]]
+- [[lineages/374-almost-heaven-catalog|(374) Almost Heaven [catalog]]]
+- [[lineages/478-b-and-m-storefront-no-return-signal-catalog-2|(478) B&M storefront no return signal [catalog] (lineages)]]
+- [[lineages/515-almost-heaven-catalog|(515) Almost Heaven [catalog]]]
+- [[lineages/b-and-m-maker-storefront-partial-return-established-2026-12-03|B&M maker storefront partial return (established, 2026-12-03)]]
+- [[lineages/spot-checks-established|Spot checks (established)]]
+- [[lineages/validator-guidance-catalog|Validator guidance [catalog]]]
+- [[lineages/dataset-22|Dataset (lineages 2)]]
+- [[lineages/b-and-m-storefront-unchanged-established-2026-12-03|B&M storefront unchanged (established, 2026-12-03)]]
+- [[lineages/seville-splash-recheck-established|Seville splash recheck (established)]]
+- [[lineages/soap-search-lead-negative|Soap search (lead, negative)]]
+- [[lineages/dataset-23|Dataset (lineages 3)]]
+- [[lineages/b-and-m-storefront-unchanged-established-2026-12-03-2|B&M storefront unchanged (established, 2026-12-03) (lineages)]]
+- [[lineages/balm-collections-search-lead-negative|Balm/collections search (lead, negative)]]
+- [[lineages/dataset-24|Dataset (lineages 4)]]
+- [[lineages/b-and-m-storefront-unchanged-established-2026-12-03-3|B&M storefront unchanged (established, 2026-12-03) (lineages 2)]]
+- [[lineages/523-placeholder-baseline-established|(523) placeholder baseline (established)]]
+- [[lineages/522-gift-card-search-lead-negative|(522) gift-card search (lead, negative)]]
+- [[lineages/dataset-25|Dataset (lineages 5)]]
+- [[lineages/b-and-m-restoration-progress-established-2026-12-03|B&M restoration progress (established, 2026-12-03)]]
+- [[lineages/seville-h-and-b-verified-established|Seville H&B verified (established)]]
+- [[lineages/389-rechecked-still-open-4|(389) rechecked, still open]]
+- [[lineages/471-rechecked|(471) rechecked]]
+- [[lineages/dataset-26|Dataset (lineages 6)]]
+- [[lineages/new-leads|New leads]]
+- [[lineages/526-spot-check-resolved-established-2026-12-03|(526) spot-check resolved (established, 2026-12-03)]]
+- [[lineages/527-still-open|(527) still open]]
+- [[lineages/dataset-27|Dataset (lineages 7)]]
+- [[lineages/new-leads-2|New leads (lineages)]]
+- [[lineages/529-no-change-established-2026-12-03|(529) no change (established, 2026-12-03)]]
+- [[lineages/528-narrowed-not-resolved-lead|(528) narrowed, NOT resolved (lead)]]
+- [[lineages/dataset-28|Dataset (lineages 8)]]
+- [[lineages/new-leads-3|New leads (lineages 2)]]
+- [[lineages/531-no-change-established-2026-12-04|(531) no change (established, 2026-12-04)]]
+- [[lineages/494-cross-ref|(494) cross-ref]]
+- [[lineages/dataset-29|Dataset (lineages 9)]]
+- [[lineages/new-leads-4|New leads (lineages 3)]]
+- [[lineages/b-and-m-partial-return-advanced-catalog-established-live-2026-12-04-13-08-utc|B&M partial return ADVANCED [catalog] (established, live 2026-12-04 13:08 UTC)]]
+- [[lineages/538-narrowed-established-live-2026-12-04-15-08-utc|(538) narrowed (established, live 2026-12-04 15:08 UTC)]]
+- [[lineages/b-and-m-storefront-catalog-established-live-read-2026-12-04-17-08-utc|B&M storefront [catalog] (established, live read 2026-12-04 17:08 UTC)]]
+- [[lineages/whole-hog-shaving-co|Whole Hog Shaving Co]]
+- [[lineages/retail-launch-imminent-established-as-maker-statement|Retail launch imminent (established as maker statement)]]
+- [[lineages/543-478-b-and-m-homepage-flapped-again-established-live-2026-12-04-19-07-utc|(543)/(478) B&M homepage flapped again (established, live 2026-12-04 19:07 UTC)]]
+- [[lineages/dataset-30|Dataset (lineages 10)]]
+- [[lineages/new-leads-5|New leads (lineages 4)]]
+- [[lineages/478-no-change-established-live-2026-12-04-21-07-utc|(478) no change (established, live 2026-12-04 21:07 UTC)]]
+- [[lineages/bartigan-and-stark-established-learned-2026-12-04|Bartigan & Stark (established, learned 2026-12-04)]]
+- [[lineages/nil-maker-page-live-established-fetched-2026-12-04-23-07-utc|Nil maker page live (established, fetched 2026-12-04 23:07 UTC)]]
+- [[lineages/dataset-footprint-is-one-posters-daily-driver-established-census-2026-12-04|Dataset footprint is one poster's daily driver (established, census 2026-12-04)]]
+- [[lineages/campione-lead|Campione (lead)]]
+- [[lineages/form-ambiguity-lead-catalog|Form ambiguity (lead) [catalog]]]
+- [[lineages/478-b-and-m-no-change-established-live-2026-12-04-23-07-utc|(478) B&M no change (established, live 2026-12-04 23:07 UTC)]]
+- [[lineages/dataset-31|Dataset (lineages 11)]]
+- [[lineages/new-leads-6|New leads (lineages 5)]]
+- [[lineages/wild-fox-rituals-established-learned-2026-12-04|Wild Fox Rituals (established, learned 2026-12-04)]]
+- [[lineages/lineup-limited-editions-established-from-review-dataset|Lineup / limited editions (established from review + dataset)]]
+- [[lineages/citrus-blast-name-collision|Citrus Blast name collision]]
+- [[lineages/478-b-and-m-no-change-established-live-2026-12-05-01-07-utc|(478) B&M no change (established, live 2026-12-05 01:07 UTC)]]
+- [[lineages/dataset-32|Dataset (lineages 12)]]
+- [[lineages/new-leads-7|New leads (lineages 6)]]

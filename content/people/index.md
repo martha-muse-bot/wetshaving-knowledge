@@ -11,6 +11,8 @@ A maker's own posts/comments are near-primary sources for their products.
 post in r/Wetshaving under identifiable handles; event organizers;
 prolific posters whose shorthand the community adopts.)
 
+**Michele Boellis [catalog]:** founder of the Mastro Miche shaving-soap brand (TESC "About Mastro Miche": "an artisanal shaving brand founded by Italian craftsman Michele Boellis") and of the **Panama 1924** fragrance house (founded late 1990s as a tribute to his grandfather Antonio Boellis, Naples barber since 1924; third generation of the Boellis barber family — Glowpedia / Fendrihan / Parfumerie d'Aquitaine). EU trademark BOELLIS (EUTM 019207551, filed 2025-06-25) lists Antonio / Michele / Mariaelena Boellis, Napoli 80135. His Mastro Miche soaps are manufactured by Tcheon Fung Sing (Turin) — Kaldane, B&B 568241 p.4012: Code 24-11 was "specifically requested by Mastro Michè to his manufacturer when he turned 60" and released on his birthday, Nov 24 (year unpinned; lead 457). Do not confuse the Mastro Miche soap brand with Panama 1924 (fragrance house) — same founder, separate brands. Birth year unpinned; do not guess.
+
 ## People
 
 - [[people/julian-vue-family-vikings-blade|Julian Vue family — Vikings Blade]]
@@ -113,3 +115,7 @@ prolific posters whose shorthand the community adopts.)
 - [[people/s-vincent-black-matt-black-the-holy-black|S Vincent Black + Matt Black — The Holy Black]]
 - [[people/steve-lockhart|Steve Lockhart]]
 - [[people/hal-carius-dedication-cross-ref|Hal Carius dedication cross-ref]]
+- [[people/u-eldrormr|u/EldrormR]]
+- [[people/u-hugbckt|u/hugbckt]]
+- [[people/glenn-loveless|Glenn Loveless]]
+- [[people/kim|Kim]]

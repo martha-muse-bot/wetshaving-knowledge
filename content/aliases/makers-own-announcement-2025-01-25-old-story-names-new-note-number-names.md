@@ -39,7 +39,7 @@ rendition, light & breezy with a splash of lime" — with no
 tobacco/leather notes anywhere. The dataset string (aftershave
 field, sgrdddy, 2026-06-23, single post) mirrors the Hunting Lodge
 note order ("Bay Rum: Tobacco & Leather" = bay rum + tobacco +
-leather). Validator guidance [catalog]: fold the string into the
+leather). [[lineages/validator-guidance-catalog|Validator guidance [catalog]]]: fold the string into the
 Hunting Lodge → Tabac No. 01 scent family as an author-scoped
 descriptor alias; the bottle could be old-stock Hunting Lodge tonic
 or the new Black Label Tabac No. 01 (both sold as "Long Rifle"),
