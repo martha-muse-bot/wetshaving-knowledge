@@ -52,5 +52,6 @@ Status key: STANDING · OVERTURNED · SUPERSEDED.
 - [[precedents/p-24-own-thing-substances-a-distinct-post-shave-treatment-is-not-an-aftershave|P-24 — Own-thing substances: a distinct post-shave treatment is not an aftershave]]
 - [[precedents/p-25-composite-split-a-field-string-joining-two-or-more-products-splits-so-each|P-25 — Composite split: a field string joining two or more products splits so each half matches its own entry]]
 - [[precedents/p-26-handles-sold-standalone-are-catalog-entries-in-their-own-handle-category|P-26 — Handles sold standalone are catalog entries in their own handle category]]
+- [[precedents/p-27-non-shaving-routine-products-get-their-own-skincare-category|P-27 — Non-shaving routine products get their own skincare category]]
 - [[precedents/overturned-precedents|Overturned precedents]]
 - [[precedents/x-01-unbranded-reseller-label-aliases-to-the-manufacturer|X-01 — "Unbranded reseller label aliases to the manufacturer"]]
