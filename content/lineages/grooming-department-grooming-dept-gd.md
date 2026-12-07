@@ -63,7 +63,7 @@ are destash. Dating correction: Fortis was already in the dataset
 in 2019 ("Grooming Dept Spa soap in Fortis base"), so the "2020+"
 tag above is too late — Fortis = 2019–~2020. Re-open only on an
 Oleo- or WCS-branded Fortis listing or a maker statement.
-**Collaborations [catalog]:** **Maol Grooming** —
+**[[lineages/collaborations-catalog|Collaborations [catalog]]]:** **Maol Grooming** —
 NOT a GD successor/rebrand (a separate Canadian aftershave brand,
 Hanover, Ontario; collab'd also with Tallow + Steel) — the
 **Frankenlime/Frankinlime** release (~Oct 2018, announced on the GD

@@ -1789,3 +1789,5 @@ re-verified live this run.**
 - [[lines/two-parallel-bases-own-scent-collections-catalog|Two parallel bases, own scent collections [catalog]]]
 - [[lines/nirvana-scent-roster-established|Nirvana scent roster (established)]]
 - [[lines/returnees-established|Returnees (established)]]
+- [[lines/asgaard-casino-catalog-established-learned-2026-12-06|Asgaard Casino [catalog] — established, learned 2026-12-06]]
+- [[lines/shaving-revolution-catalog-established-learned-2026-12-07|Shaving Revolution [catalog] — established, learned 2026-12-07]]

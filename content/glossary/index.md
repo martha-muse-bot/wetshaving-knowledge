@@ -236,3 +236,5 @@ only. Dataset-context first (the DG-run method), then web for the unpinned.
 - [[glossary/mm14|MM14]]
 - [[glossary/fw24|FW24]]
 - [[glossary/mmfbt-mmtech|MMFBT, MMTech]]
+- [[glossary/mmgp|MMGP]]
+- [[glossary/gatsby|Gatsby]]
