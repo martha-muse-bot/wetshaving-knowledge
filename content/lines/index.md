@@ -1791,3 +1791,8 @@ re-verified live this run.**
 - [[lines/returnees-established|Returnees (established)]]
 - [[lines/asgaard-casino-catalog-established-learned-2026-12-06|Asgaard Casino [catalog] — established, learned 2026-12-06]]
 - [[lines/shaving-revolution-catalog-established-learned-2026-12-07|Shaving Revolution [catalog] — established, learned 2026-12-07]]
+- [[lines/correction-established-learned-2026-12-08-catalog|CORRECTION (established, learned 2026-12-08) [catalog]]]
+- [[lines/first-genuine-dataset-strings-established-catalog|First genuine dataset strings (established) [catalog]]]
+- [[lines/478-b-and-m-watch|(478) B&M watch (lines)]]
+- [[lines/dataset-20|Dataset (lines 8)]]
+- [[lines/new-leads-12|New leads (lines 12)]]
