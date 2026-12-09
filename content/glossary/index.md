@@ -238,3 +238,6 @@ only. Dataset-context first (the DG-run method), then web for the unpinned.
 - [[glossary/mmfbt-mmtech|MMFBT, MMTech]]
 - [[glossary/mmgp|MMGP]]
 - [[glossary/gatsby|Gatsby]]
+- [[glossary/rk|RK]]
+- [[glossary/ccc|CCC (glossary)]]
+- [[glossary/ark-trans-ark-soft-ark|ARK / Trans ARK / Soft ARK]]

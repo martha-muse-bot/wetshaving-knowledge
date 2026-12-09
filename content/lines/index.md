@@ -1796,3 +1796,5 @@ re-verified live this run.**
 - [[lines/478-b-and-m-watch|(478) B&M watch (lines)]]
 - [[lines/dataset-20|Dataset (lines 8)]]
 - [[lines/new-leads-12|New leads (lines 12)]]
+- [[lines/one-tallow-base-scent-sets-catalog-established-learned-2026-12-08|One tallow base, scent sets [catalog] — established, learned 2026-12-08]]
+- [[lines/buffalo-base-catalog-established-lead-learned-2026-12-08|Buffalo Base [catalog] — established/lead, learned 2026-12-08]]
