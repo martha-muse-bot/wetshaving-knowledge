@@ -1,0 +1,13 @@
+---
+title: "New leads (lineages 45)"
+description: "New leads: (662) Whipped Dog catalog cleanup — verified knot/handle entries from archived maker pages, fold 52 clusters, split third-party-knot composites. (663) Whipped Dog current…"
+tags:
+  - lineages
+  - unknown
+confidence: "unknown"
+source: "lineages.md"
+---
+
+*Confidence: unknown · Source: [[lineages|Lineages]]*
+
+**[[lineages/new-leads|New leads]]:** (662) Whipped Dog catalog cleanup — verified knot/handle entries from archived maker pages, fold 52 clusters, split third-party-knot composites. (663) Whipped Dog current status/founding/location + sight-unseen end date.

@@ -241,3 +241,6 @@ only. Dataset-context first (the DG-run method), then web for the unpinned.
 - [[glossary/rk|RK]]
 - [[glossary/ccc|CCC (glossary)]]
 - [[glossary/ark-trans-ark-soft-ark|ARK / Trans ARK / Soft ARK]]
+- [[glossary/bbs-catalog-ambiguous-established-2026-12-09|BBS [catalog] — AMBIGUOUS, established 2026-12-09]]
+- [[glossary/dsc-ds|DSC / DS]]
+- [[glossary/btblc-catalog-established-author-scoped-learned-2026-12-09|BtBLC [catalog] — established (author-scoped), learned 2026-12-09]]
