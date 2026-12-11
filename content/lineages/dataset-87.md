@@ -1,0 +1,13 @@
+---
+title: "Dataset (lineages 67)"
+description: "Dataset: notes-mining >=2026-12-09: 32 rows, 0 pattern hits. Next slice >=2026-12-09."
+tags:
+  - lineages
+  - unknown
+confidence: "unknown"
+source: "lineages.md"
+---
+
+*Confidence: unknown · Source: [[lineages|Lineages]]*
+
+**Dataset:** notes-mining >=2026-12-09: 32 rows, 0 pattern hits. Next slice >=2026-12-09.
