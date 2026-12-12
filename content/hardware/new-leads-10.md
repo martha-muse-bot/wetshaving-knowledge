@@ -1,6 +1,6 @@
 ---
 title: "New leads (hardware 10)"
-description: "New leads: (626) MM24 catalog cleanup — fold gem-m24 duplicate, verify brass/two-tone/square-vs-round-tooth as attributes, GEM/MMOC-prefixed strings never to GEM entries. (627) Sibling-build census —…"
+description: "New leads: (614) OliWorks catalog promotion — verify M3teorite on maker page, fold 22 clusters (material/plate/colour attributes), create OliBlade entry for the 2 adjustable rows and un-fold the…"
 tags:
   - hardware
   - unknown
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/new-leads|New leads]]:** (626) MM24 catalog cleanup — fold gem-m24 duplicate, verify brass/two-tone/square-vs-round-tooth as attributes, GEM/MMOC-prefixed strings never to GEM entries. (627) Sibling-build census — MM14/MMTech/MMFBT/FW24/Scrubty-four constructions + entries owed, EldrormR current production/status.
+**[[lineages/new-leads|New leads]]:** (614) OliWorks catalog promotion — verify M3teorite on maker page, fold 22 clusters (material/plate/colour attributes), create OliBlade entry for the 2 adjustable rows and un-fold the Gillette Slim alias. (615) Bare "Oliworks" brush row identity (Asteroid Ti vs synthetic) + M3[Ti]orite/collector-edition sweep of maker store.

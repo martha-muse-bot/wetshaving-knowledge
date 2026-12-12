@@ -1,6 +1,6 @@
 ---
 title: "New leads (hardware 8)"
-description: "New leads: (600) Reggie's catalog promotion — verify Jupiter/Saturn/Titan on maker pages, fold spelling clusters, add 2023 Titan row, refresh attestation. (601) Founder/founding year and…"
+description: "New leads: (590) Anbbas catalog cleanup — verify badger vs synthetic families on retailer/listing photos, fold kindsimian size/colour clusters, refresh Silvertip attestation, pin brand origin/maker…"
 tags:
   - hardware
   - unknown
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/new-leads|New leads]]:** (600) Reggie's catalog promotion — verify Jupiter/Saturn/Titan on maker pages, fold spelling clusters, add 2023 Titan row, refresh attestation. (601) Founder/founding year and Jupiter/Saturn launch dates; whether Saturn/Titan heads differ beyond material.
+**[[lineages/new-leads|New leads]]:** (590) Anbbas catalog cleanup — verify badger vs synthetic families on retailer/listing photos, fold kind_simian size/colour clusters, refresh Silvertip attestation, pin brand origin/maker if any primary source exists. (591) Arganove (typed "Arga Nove") Woody Forest — see [[aliases|Product aliases]] this run; entry/watch decision.

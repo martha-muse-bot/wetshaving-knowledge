@@ -1,6 +1,6 @@
 ---
 title: "New leads (hardware 4)"
-description: "New leads: (578) Durdan catalog cleanup — verify Le Maurice/La Faulx/Numéro 7 on maker pages, fold gap/plate/handle clusters, correct catalog product spelling \"Le Faulx\" to maker \"La Faulx\". (579)…"
+description: "New leads: (572) Urkunet catalog cleanup — fold 1.5mm-plate + Uruknet-misspelling clusters into one Assassin entry, unify brandgroup, verify on maker page; Master Edition entry owed when strings…"
 tags:
   - hardware
   - unknown
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/new-leads|New leads]]:** (578) Durdan catalog cleanup — verify Le Maurice/La Faulx/Numéro 7 on maker pages, fold gap/plate/handle clusters, correct catalog product spelling "Le Faulx" to maker "La Faulx". (579) Rasoir Nadur Intime launch date + whether any dataset strings appear; Chloé surname/role.
+**[[lineages/new-leads|New leads]]:** (572) Urkunet catalog cleanup — fold 1.5mm-plate + Uruknet-misspelling clusters into one Assassin entry, unify brand_group, verify on maker page; Master Edition entry owed when strings appear. (573) Carry surname + OUMO/Urkunet corporate relation; standard Assassin launch + Strix AC watch.

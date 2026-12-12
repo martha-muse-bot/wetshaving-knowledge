@@ -1,6 +1,6 @@
 ---
 title: "Catalog [catalog] (hardware 3)"
-description: "Catalog catalog: SBS clusters exist (unverified/razor/ikon-sbs-black-rhodium-ufo-ss-goliath-xl, ikon-sbs-head-on-maggard-blue-mr-16, ikon-sbs-head-on-mmw-quot-fatty-quot-aluminum-handle) but there is…"
+description: "Catalog catalog: 100 iKon clusters, ALL unverified/corroborated/attested, NO verified target. Examples: unverified/razor/ikon-b1 (corroborated), ikon-b1-deluxe, ikon-b1-oc, ikon-b1-standard,…"
 tags:
   - hardware
   - unknown
@@ -11,4 +11,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/catalog-catalog|Catalog [catalog]]]:** SBS clusters exist (`unverified/razor/ikon-sbs-black-rhodium-ufo-ss-goliath-xl`, `ikon-sbs-head-on-maggard-blue-mr-16`, `ikon-sbs-head-on-mmw-quot-fatty-quot-aluminum-handle`) but there is **no bare `ikon-sbs` key** — the 19 bare-SBS strings need a home when the SBS head entry is promoted. The two generations are ONE entry (P-17 model-attribute: material/era as attributes, brass original vs aluminum reissue as variants) — never split SBS into brass vs aluminum entries.
+**[[lineages/catalog-catalog|Catalog [catalog]]]: ~100 iKon clusters, ALL unverified/corroborated/attested, NO verified target.** Examples: `unverified/razor/ikon-b1` (corroborated), `ikon-b1-deluxe`, `ikon-b1-oc`, `ikon-b1-standard`, `ikon-b1-slant`, `ikon-tek` (attested), `ikon-101`, `ikon-102`, `ikon-x3-*`, `ikon-shavecraft-101/102`, `ikon-el-jefe`, `ikon-sbs-*`. The B1 Standard/Deluxe mapping above is the promotion key for the B1 family — validators should not need a separate model hunt for it.

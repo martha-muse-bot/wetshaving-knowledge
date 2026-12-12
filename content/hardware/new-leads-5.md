@@ -1,6 +1,6 @@
 ---
 title: "New leads (hardware 5)"
-description: "New leads: (584) Design94 catalog cleanup — fold 5 corroborated Aviation94 spelling clusters, verify on maker page, pin whether Titanium/Aviation/Life/Infinity are one geometry (one entry, series as…"
+description: "New leads: (578) Durdan catalog cleanup — verify Le Maurice/La Faulx/Numéro 7 on maker pages, fold gap/plate/handle clusters, correct catalog product spelling \"Le Faulx\" to maker \"La Faulx\". (579)…"
 tags:
   - hardware
   - unknown
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/new-leads|New leads]]:** (584) Design94 catalog cleanup — fold 5 corroborated Aviation94 spelling clusters, verify on maker page, pin whether Titanium/Aviation/Life/Infinity are one geometry (one entry, series as attribute) or distinct models before creating Ti/Infinity entries. (585) SpaCe/Space + OnFire + Black Beach finish-name map across series/materials from maker shop; Life-series handle/head options primary source.
+**[[lineages/new-leads|New leads]]:** (578) Durdan catalog cleanup — verify Le Maurice/La Faulx/Numéro 7 on maker pages, fold gap/plate/handle clusters, correct catalog product spelling "Le Faulx" to maker "La Faulx". (579) Rasoir Nadur Intime launch date + whether any dataset strings appear; Chloé surname/role.

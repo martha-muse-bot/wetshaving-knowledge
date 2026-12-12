@@ -1,6 +1,6 @@
 ---
 title: "Catalog [catalog] (hardware)"
-description: "Catalog catalog: brand of record = AMACK (\"AMACK Shaving\" attested in-string; variants \"AMACK4Shaving\"/\"AMACK4\" are the maker's own handle). Existing corroborated entries already use brand \"AMACK\"…"
+description: "Catalog catalog: six unverified brush clusters carry the numbers (1dg-b3-jeffington-blood-of-kings-2-band-badger, 2dg-b11-jefferson-pearl-of-the-stars-28mm-2-band-badger,…"
 tags:
   - hardware
   - unknown
@@ -11,4 +11,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/catalog-catalog|Catalog [catalog]]]:** brand of record = **AMACK** ("[[lineages/amack-shaving|AMACK Shaving]]" attested in-string; variants "AMACK4Shaving"/"AMACK4" are the maker's own handle). Existing corroborated entries already use brand "AMACK" (Badger) / "AMACK Synthetic" — these stand; unverified AMACK clusters can fold against this brand. **DISAMBIGUATION:** RazoRock "Game Changer" is a **RAZOR** (GC0.84 etc.); AMACK "Game Changer" is a **KNOT** — format disambiguates, never merge. Loose-knot strings ("AMACK4shaving 24mm Sunrise synth", 14x) = the maker's knot line.
+**[[lineages/catalog-catalog|Catalog [catalog]]]:** six unverified brush clusters carry the numbers (`1dg-b3-jeffington-blood-of-kings-2-band-badger`, `2dg-b11-jefferson-pearl-of-the-stars-28mm-2-band-badger`, `3dogwood-w-dg-b12-butterscotch-2-band-badger`, `4dogwood-w-dg-b14-hybrid-2-band-badger`, `5dg-b15-all-might-true-form-washington-badger`, `6dg-b16-thaw-washington-badger`) — every one has an unnumbered twin cluster (`dg-b3-jeffington-blood-of-kings-2-band-badger`, `dg-b11-jefferson-pearl-of-the-stars-28mm-2-band-badger`, `dogwood-w-dg-b12-butterscotch-2-band-badger`, `dogwood-w-dg-b14-hybrid-2-band-badger`, `dg-b15-all-might-true-form-washington-badger`, `dg-b16-thaw-washington-b16-badger`). Fold rule: strip the leading inventory number, fold numbered → unnumbered. Never create a "1DG" brand or entry.

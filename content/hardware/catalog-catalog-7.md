@@ -1,6 +1,6 @@
 ---
 title: "Catalog [catalog] (hardware 7)"
-description: "Catalog catalog: unverified/razor/ikon-el-jefe (corroborated) is promotion-ready on B&B firsthand + dataset evidence; format = AC (Artist Club), never DE. v1/v2 as era attributes; \"adjustable\" never…"
+description: "Catalog catalog: unverified/razor/ikon-101 / ikon-shavecraft-101 clusters fold into a new OG1 entry (maker-listing evidence + design identity); ikon-102 stays its own entry (dropped model, no live…"
 tags:
   - hardware
   - unknown
@@ -11,4 +11,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/catalog-catalog|Catalog [catalog]]]:** `unverified/razor/ikon-el-jefe` (corroborated) is promotion-ready on B&B firsthand + dataset evidence; format = **AC** (Artist Club), never DE. v1/v2 as era attributes; "adjustable" never a feature claim.
+**[[lineages/catalog-catalog|Catalog [catalog]]]:** `unverified/razor/ikon-101` / `ikon-shavecraft-101` clusters fold into a new OG1 entry (maker-listing evidence + design identity); `ikon-102` stays its own entry (dropped model, no live evidence route — photos/Wayback); X3 clusters stand separate; `ikon-el-jefe` entry owed (see below).

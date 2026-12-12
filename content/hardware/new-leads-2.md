@@ -1,6 +1,6 @@
 ---
 title: "New leads (hardware 2)"
-description: "New leads: (570) Dawid surname / Nord Razors company + Kickstarter timeline. (571) Freyja catalog verification via maker product page; brand form Nord vs Nord Razors."
+description: "New leads: (560) Dovo Shavette alias audit — split all non-Shavette Dovo straight models into their own entries (226 mis-credited rows). (561) Bare-Bismarck vintage identity — Maggard 4/8 square…"
 tags:
   - hardware
   - unknown
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/new-leads|New leads]]:** (570) Dawid surname / Nord Razors company + Kickstarter timeline. (571) Freyja catalog verification via maker product page; brand form Nord vs Nord Razors.
+**[[lineages/new-leads|New leads]]:** (560) Dovo Shavette alias audit — split all non-Shavette Dovo straight models into their own entries (226 mis-credited rows). (561) Bare-Bismarck vintage identity — Maggard 4/8 square point, High Class, No.49, Shave Revolution: pre-Dovo Bismarck Razor Works models or clones?

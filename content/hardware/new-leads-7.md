@@ -1,6 +1,6 @@
 ---
 title: "New leads (hardware 7)"
-description: "New leads: (590) Anbbas catalog cleanup — verify badger vs synthetic families on retailer/listing photos, fold kindsimian size/colour clusters, refresh Silvertip attestation, pin brand origin/maker…"
+description: "New leads: (586) Maxwell June catalog cleanup — create/verify Twin Blade entry from maker page, fold 2021–22 clusters there (not into MJ Double Edge), verify MJ Double Edge on maker page, refresh…"
 tags:
   - hardware
   - unknown
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[lineages/new-leads|New leads]]:** (590) Anbbas catalog cleanup — verify badger vs synthetic families on retailer/listing photos, fold kind_simian size/colour clusters, refresh Silvertip attestation, pin brand origin/maker if any primary source exists. (591) Arganove (typed "Arga Nove") Woody Forest — see [[aliases|Product aliases]] this run; entry/watch decision.
+**[[lineages/new-leads|New leads]]:** (586) Maxwell June catalog cleanup — create/verify Twin Blade entry from maker page, fold 2021–22 clusters there (not into MJ Double Edge), verify MJ Double Edge on maker page, refresh attestation. (587) MJ Double Edge launch date + cap variants (standard/sensitive/EX) primary source; "Tuxedo" string meaning (no maker Tuxedo finish found — colours are Clear/Dusk Grey/Black); Twin Blade 2026 redesign confirmation.

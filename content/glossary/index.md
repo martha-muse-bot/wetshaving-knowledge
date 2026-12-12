@@ -244,3 +244,6 @@ only. Dataset-context first (the DG-run method), then web for the unpinned.
 - [[glossary/bbs-catalog-ambiguous-established-2026-12-09|BBS [catalog] — AMBIGUOUS, established 2026-12-09]]
 - [[glossary/dsc-ds|DSC / DS]]
 - [[glossary/btblc-catalog-established-author-scoped-learned-2026-12-09|BtBLC [catalog] — established (author-scoped), learned 2026-12-09]]
+- [[glossary/wostie|Wostie]]
+- [[glossary/shd-2|SHD (glossary)]]
+- [[glossary/st-1-st-2-st-3|ST-1 / ST-2 / ST-3]]

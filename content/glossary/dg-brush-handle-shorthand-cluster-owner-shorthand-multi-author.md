@@ -1,6 +1,6 @@
 ---
 title: "DG brush-handle shorthand cluster (owner shorthand, multi-author"
-description: "DG brush-handle shorthand cluster (owner shorthand, multi-author — expand in brush context) catalog: - Jeffo / Jeffos / Jeffington = the Jefferson handle (Declaration Grooming; e.g. \"Declaration B14…"
+description: "DG brush-handle shorthand cluster (owner shorthand, multi-author — expand in brush context) catalog: - Jeffo / Jeffos = the Jefferson handle (Declaration Grooming; e.g. \"DG Jeffo Goldmember B6\").…"
 tags:
   - glossary
   - established
@@ -15,9 +15,14 @@ learned: "2026-11-04"
 
 **DG brush-handle shorthand cluster (owner shorthand, multi-author —
 expand in brush context)** [catalog]:
-- **Jeffo / Jeffos / Jeffington** = the **Jefferson** handle
-([[lines/declaration-grooming|Declaration Grooming]]; e.g. "Declaration B14 Jeffington 'Know It
-All'", "DG Jeffo Goldmember B6"). Established 2026-11-04.
+- **Jeffo / Jeffos** = the **Jefferson** handle
+([[lines/declaration-grooming|Declaration Grooming]]; e.g. "DG Jeffo Goldmember B6"). Established 2026-11-04.
+**CORRECTION 2026-12-12:** **Jeffington is NOT a Jefferson shorthand** — it is a
+distinct hybrid handle shape (Washington × Jefferson; maker's own copy, see
+[[hardware|Hardware lore]] Jeffington entry, corrected 2026-11-19). "Declaration B14
+Jeffington 'Know It All'" names the Jeffington shape. This glossary bullet
+carried the error from 2026-11-04 until this run; do not expand Jeffington
+as Jefferson anywhere.
 - **Theo / Skinny Theo** = the **Theodore** handle (Skinny Theo =
 a Theodore variant). Established 2026-11-04.
 - **Franko** = the **Franklin** handle (2016 Brushworks-era handle;
@@ -36,3 +41,14 @@ fanchurian", B&B 636334). False-friend warning: never fold a
 [catalog]
 - **LGMP** ("Declaration LGMP - 28mm B9A", CosmoBarber 2020) =
 UNEXPANDED single-author tag — never expand. Lead, 2026-11-04.
+- **1DG–6DG / 3Dogwood / 4Dogwood** = **Letitroll13's own den numbers** for his
+six DG-knotted brushes (1DG B3 Jeffington Blood of Kings, 2DG B11 Jefferson
+Pearl Of The Stars, 3Dogwood w/ DG B12 Butterscotch, 4Dogwood w/ DG B14
+Hybrid, 5DG B15 All Might True Form Washington, 6DG B16 Thaw Washington;
+57 rows, all his, 2025–2026). Single-author pet label — strip the number,
+never expand as a brand or model, never read as acquisition order.
+Established 2026-12-12. [catalog]
+- **BOK / PoTS** = Blood of Kings / Pearl Of The Stars (DG resin colorways).
+"BofK" has ZERO dataset rows (B&B-only); "PoTS" exactly 1 dataset row
+(J33pGuy13, "DG PoTS B9A+", 2024-03-06) — lead-grade expansion only.
+Established 2026-12-12. [catalog]
