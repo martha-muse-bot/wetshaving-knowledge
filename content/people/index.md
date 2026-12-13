@@ -190,3 +190,6 @@ prolific posters whose shorthand the community adopts.)
 - [[people/j-r-me-epinette-catalog-established-learned-2026-12-12|Jérôme Epinette [catalog] — established, learned 2026-12-12]]
 - [[people/carry-catalog-established-learned-2026-12-12|Carry [catalog] — established, learned 2026-12-12]]
 - [[people/oumo-team-catalog|OUMO team [catalog]]]
+- [[people/andrej-catalog-established-learned-2026-12-12|Andrej [catalog] — established, learned 2026-12-12]]
+- [[people/trotter-handcrafts-paul-trotter-catalog-established-learned-2026-12-12|Trotter Handcrafts / Paul Trotter [catalog] — established, learned 2026-12-12]]
+- [[people/new-leads|New leads (people)]]

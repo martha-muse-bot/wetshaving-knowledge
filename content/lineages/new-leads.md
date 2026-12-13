@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**New leads:** (526) B&M H&B Lavender/Waves spot-check + full H&B range count; (527) B&M shaving-soap link watch — H&B return may precede soap restoration.
+**[[lineages/new-lead|New lead]]s:** (526) B&M H&B Lavender/Waves spot-check + full H&B range count; (527) B&M shaving-soap link watch — H&B return may precede soap restoration.

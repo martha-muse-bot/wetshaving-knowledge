@@ -13,5 +13,5 @@ source: "world_notes.md"
 **[[world/the-holy-black-new-york-texas|The Holy Black, New York → Texas]] — LEAD (single podcast source):**
 Sharpologist WST ep. 200 (Jan 20, 2026): "the Holy Black is moving
 from New York to Texas." Host: "Not much information online yet."
-Needs a second source (maker announcement, retailer note). New lead
+Needs a second source (maker announcement, retailer note). [[lineages/new-lead|New lead]]
 (c4-narrow-140).

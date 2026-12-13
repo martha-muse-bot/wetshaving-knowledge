@@ -12,4 +12,4 @@ source: "lineages.md"
 
 **BONUS from the descriptions-page read:** the page also heads one scent
 "Ausflug (custom project, no longer available)" — the only scent with
-that label (not "(discontinued)"). New lead (278).
+that label (not "(discontinued)"). [[lineages/new-lead|New lead]] (278).

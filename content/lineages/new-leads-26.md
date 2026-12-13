@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|New leads]]:** (614) catalog promotion/OliBlade entry; (615) brush-row identity + titanium/collector sweep.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (614) catalog promotion/OliBlade entry; (615) brush-row identity + titanium/collector sweep.

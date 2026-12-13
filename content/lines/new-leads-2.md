@@ -10,4 +10,4 @@ source: "product_lines.md"
 
 *Confidence: unknown · Source: [[lines|Product lines]]*
 
-**[[lineages/new-leads|New leads]]:** (500) Kathmandu AS EAN via label photo / BU listing; (501) Stirling companion recheck when mirror refreshes past 2026-11-29 or Maggard lists the batch.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (500) Kathmandu AS EAN via label photo / BU listing; (501) Stirling companion recheck when mirror refreshes past 2026-11-29 or Maggard lists the batch.
