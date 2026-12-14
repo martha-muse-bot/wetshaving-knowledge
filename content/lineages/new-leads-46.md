@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 45)"
-description: "New leads: (662) Whipped Dog catalog cleanup — verified knot/handle entries from archived maker pages, fold 52 clusters, split third-party-knot composites. (663) Whipped Dog current…"
+description: "New leads: (660) BBS catalog cleanup — Byzantio promotion, Nile Lotus duplicate fold, Holy Gail→Holy Grail, Chessmaster entry, aftershave companions, brand-variant canonicalization. (661) BBS…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (662) Whipped Dog catalog cleanup — verified knot/handle entries from archived maker pages, fold 52 clusters, split third-party-knot composites. (663) Whipped Dog current status/founding/location + sight-unseen end date.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (660) BBS catalog cleanup — Byzantio promotion, Nile Lotus duplicate fold, Holy Gail→Holy Grail, Chessmaster entry, aftershave companions, brand-variant canonicalization. (661) BBS owner/founding + Epsilon Edition enumeration + base-generation chronology.

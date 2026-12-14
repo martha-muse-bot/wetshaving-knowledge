@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 71)"
-description: "New leads: (716) Henckels catalog build-out — verified entries for the big models (14/17/72/472/451/50/401/Twin Beauty) on labeled-photo/eBay-photo evidence, fold the 125 clusters by model number,…"
+description: "New leads: (714) Marshall Made evidence route — Etsy shop liveness/listings, 2026 website, knot supplier, whether Reds/Dirty Stubby are repeatable shapes or one-off customs (P-19/P-26). (715) Dirty…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (716) Henckels catalog build-out — verified entries for the big models (14/17/72/472/451/50/401/Twin Beauty) on labeled-photo/eBay-photo evidence, fold the 125 clusters by model number, fix blade/brush junk clusters. (717) Razor-production end date + late unnumbered/Twin Beauty era + whether any Friodur blanks were ground after factory production ended (NOS-blank regrinds reported 2014).
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (714) Marshall Made evidence route — Etsy shop liveness/listings, 2026 website, knot supplier, whether Reds/Dirty Stubby are repeatable shapes or one-off customs (P-19/P-26). (715) Dirty Stubby knot identity — "50/50 Signature Badger" (2026-04-02) vs "Manchurian Finest Badger" (from 2026-04-11) same brush re-described or re-knotted; Reds 24mm vs 26mm poster inconsistency.

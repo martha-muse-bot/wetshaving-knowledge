@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 29)"
-description: "New leads: (622) Valentini Garage Works maker evidence route — identity/location/status, maker social/store page or labeled photo; recheck if more authors/rows appear. (623) Catalog treatment —…"
+description: "New leads: (620) Ale Razors maker evidence route — location/current status, maker social/store page or labeled photo for a verified brand-level entry. (621) Catalog cleanup — fold SK1 Tribute…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (622) Valentini Garage Works maker evidence route — identity/location/status, maker social/store page or labeled photo; recheck if more authors/rows appear. (623) Catalog treatment — brand-level entry vs P-19 custom-commission handling for the 2 Bull Nose rows once maker evidence lands; do not create a verified entry on strings alone.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (620) Ale Razors maker evidence route — location/current status, maker social/store page or labeled photo for a verified brand-level entry. (621) Catalog cleanup — fold SK1 Tribute Ale/Alejo split + Canister-Damascus, credit ALE 9/8 composite halves, confirm P-19 brand-level treatment vs any named model (SK1 Tribute).

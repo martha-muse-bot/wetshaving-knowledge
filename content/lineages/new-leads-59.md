@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 58)"
-description: "New leads: (690) Scentsy catalog — Vanilla Bourbon entry (Father's Day 2021 bundle evidence + scribe photo), Tangerine Dream pin (real scent vs Sandalwood Tangerine misname), attestation refresh on 4…"
+description: "New leads: (688) Cajun Blade catalog cleanup — Bayou Butter preshave entry, Tropical Coconut Lime soap corroborated→verified + aftershave promotion on maker evidence, Wid's brand-of-record form,…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (690) Scentsy catalog — Vanilla Bourbon entry (Father's Day 2021 bundle evidence + scribe__ photo), Tangerine Dream pin (real scent vs Sandalwood Tangerine misname), attestation refresh on 4 verified entries. (691) Scentsy named-tube chronology — Hit the Town + Sandalwood Tangerine collection/season dates, whether Cream Shave Soap survived past 2021 collections, Refreshing Face Balm dataset absence check.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (688) Cajun Blade catalog cleanup — Bayou Butter preshave entry, Tropical Coconut Lime soap corroborated→verified + aftershave promotion on maker evidence, Wid's brand-of-record form, ACR1/CSR1 duplicate-cluster folds + Cottonmouth/Shavette pin, unverified soap roster (Bourbon Cowboy, Daiquiri Shack, Neutral Ground, Savon Nu, The Drake). (689) Eric's town/base chronology — Brangus 2.0 vs 2.1 vs White Walker/El Mescalero bases and the Braford/Bradford reviewer misspellings, Parish Reserve collection roster, Njshzhee/El Mescalero collab brand form.

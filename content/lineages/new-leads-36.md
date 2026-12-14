@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 35)"
-description: "New leads: (640) Soap Palooza history — David Young location/founding, Havana Drift × Long Island Shaving corroboration, full scent/form enumeration from maker store. (641) Catalog cleanup — promote…"
+description: "New leads: (636) FlyDear primary evidence + catalog fold — maker/supplier page or readable tuck photo naming FlyDear Super Platinum; fold 7 clusters, settle bare FlyDear alias; check Ewanto label…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (640) Soap Palooza history — David Young location/founding, Havana Drift × Long Island Shaving corroboration, full scent/form enumeration from maker store. (641) Catalog cleanup — promote corroborated/unverified Soap Palooza scents on maker pages, fold Dec-7 Hellbent Cherry aftershave string variant, watch for Texas Trail / When the Leaves Turn strings.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (636) FlyDear primary evidence + catalog fold — maker/supplier page or readable tuck photo naming FlyDear Super Platinum; fold 7 clusters, settle bare FlyDear alias; check Ewanto label claim. (637) Xirui sibling harvest — Matgicol (9 rows) and Rhinoceros XR vs A77 format split (11 rows) catalog entries/evidence; Doreo same-maker question from B&B thread.

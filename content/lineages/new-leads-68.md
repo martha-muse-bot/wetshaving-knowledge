@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 67)"
-description: "New leads: (708) Reggie's catalog entries owed (Jupiter/Saturn/Titan DE; Mercury/Eris cartridge; Luna brush) + founder-name pin. (709) Reggie's Io launch watch (carbon-fibre handle DE, in final…"
+description: "New leads: (706) Seaforth brand-of-record cleanup — era-owner model (Spearhead 2019–2025 / HoM 2026–), duplicate brand-form verified pairs, Épée entries' Spearhead id prefix vs bare-Seaforth! label…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (708) Reggie's catalog entries owed (Jupiter/Saturn/Titan DE; Mercury/Eris cartridge; Luna brush) + founder-name pin. (709) Reggie's Io launch watch (carbon-fibre handle DE, in final development per maker FAQ).
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (706) Seaforth brand-of-record cleanup — era-owner model (Spearhead 2019–2025 / HoM 2026–), duplicate brand-form verified pairs, Épée entries' Spearhead id prefix vs bare-Seaforth! label form, Marie (1 fragrance row 2026-10-07, verified entry exists) identity. (707) Spearhead wind-down — Dennis surname, Miamisburg pin, razor-case product, whether Spearhead sells anything post-Seaforth, exact goseaforth relaunch date (Jan plan vs Sep dataset burst).

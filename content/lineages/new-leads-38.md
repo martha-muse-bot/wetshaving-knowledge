@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 37)"
-description: "New leads: (644) Mountain Hare primary-evidence route — Jeremy surname/handle, any Etsy/Instagram/Facebook shop archive, brush handle shape names (P-26) vs one-off colorways. (645) Catalog…"
+description: "New leads: (642) Kepkinh catalog cleanup — brand-of-record stays Kepkinh per maker labels (KERKINH/Kerkini aliases only), promote corroborated soaps on HairMaker evidence, create Frosty Lemon balm +…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (644) Mountain Hare primary-evidence route — Jeremy surname/handle, any Etsy/Instagram/Facebook shop archive, brush handle shape names (P-26) vs one-off colorways. (645) Catalog disposition — SHEBAWA cluster creation / P-23 anecdotal for both soaps; fold composite-contaminated brush clusters.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (642) Kepkinh catalog cleanup — brand-of-record stays Kepkinh per maker labels (KERKINH/Kerkini aliases only), promote corroborated soaps on HairMaker evidence, create Frosty Lemon balm + Witch Hazel Toner entries, fold composites. (643) Georgios Mentis / maker identity, location, founding, current status and full aftershave enumeration — maker/Etsy/retailer primary source.

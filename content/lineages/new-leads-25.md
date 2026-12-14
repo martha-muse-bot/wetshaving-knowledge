@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 24)"
-description: "New leads: (612) Hippocampus maker identity + primary evidence (label photo from poster's albums; local/market maker?); skincare entry creation for Charcoal Lavender + Eucalyptus & Tea Tree once…"
+description: "New leads: (610) HSSC full maker-catalogue sweep (highlandspringssoap.ca) vs catalog — pin current lineup, Kootenay Blue/Mystic/Citrus/Notti de Vienza status, Found Cherry entry; (611) Eclipse…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (612) Hippocampus maker identity + primary evidence (label photo from poster's albums; local/market maker?); skincare entry creation for Charcoal Lavender + Eucalyptus & Tea Tree once evidenced. (613) Eucalyptea vs Eucalyptus & Tea Tree facial soap (distinct shave soap or same bar in soap field?) and Blue Turtle vs Tortuga azul congelada (translation/theme rename or menthol variant?) — resolve before folding.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (610) HSSC full maker-catalogue sweep (highlandspringssoap.ca) vs catalog — pin current lineup, Kootenay Blue/Mystic/Citrus/Notti de Vienza status, Found Cherry entry; (611) Eclipse brand-of-record/attestation refresh — APR scent + HSSC soap, fold unverified Eclipse clusters, confirm splash/balm forms.

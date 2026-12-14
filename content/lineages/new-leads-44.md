@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 43)"
-description: "New leads: (658) Griffith knot-line promotion — maker knot pages for High Mountain/Silvertip/boar/horse + knot-shard entries and brush-cluster folds. (659) Griffith own-label Barber Shop soap +…"
+description: "New leads: (656) RDC catalog promotion — Etsy listing evidence for own knots (Raptor/DinoBoar/High Mountain Rex/Manchuridon) + handle-shape vs one-off colorway disposition (P-26) for 152 clusters.…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (658) Griffith knot-line promotion — maker knot pages for High Mountain/Silvertip/boar/horse + knot-shard entries and brush-cluster folds. (659) Griffith own-label Barber Shop soap + "Griffith 15/16 Silver Steel" handmade-vs-restored identity.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (656) RDC catalog promotion — Etsy listing evidence for own knots (Raptor/DinoBoar/High Mountain Rex/Manchuridon) + handle-shape vs one-off colorway disposition (P-26) for 152 clusters. (657) Nate surname/location/founding, Summer Break Courage/Resilience collab pin, Fanzine production-partner role (with 580).

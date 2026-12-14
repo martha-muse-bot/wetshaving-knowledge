@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 49)"
-description: "New leads: (670) Leavitt & Peirce brush identity — house-brand vs third-party maker (photo-label route via author's posts; in-store stock check impossible remotely); fix catalog brand spelling…"
+description: "New leads: (668) Hearth and Altar catalog cleanup — fold Zeus/Ambrosial Croap duplicates, promote corroborated scents via maker/TRC pages, Xenios + Eternal Lavender entries, body-butter category…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (670) Leavitt & Peirce brush identity — house-brand vs third-party maker (photo-label route via author's posts; in-store stock check impossible remotely); fix catalog brand spelling Pierce→Peirce + attestation refresh. (671) Founder Wallace vs Waldo Peirce + Macdonald generational details on primary sources.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (668) Hearth and Altar catalog cleanup — fold Zeus/Ambrosial Croap duplicates, promote corroborated scents via maker/TRC pages, Xenios + Eternal Lavender entries, body-butter category decision. (669) Will+Sarah surnames/location/founding date + full scent roster (Baneful Herb/Daybreak Mango/Xenios have no dataset rows yet).

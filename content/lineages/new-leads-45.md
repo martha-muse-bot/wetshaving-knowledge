@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 44)"
-description: "New leads: (660) BBS catalog cleanup — Byzantio promotion, Nile Lotus duplicate fold, Holy Gail→Holy Grail, Chessmaster entry, aftershave companions, brand-variant canonicalization. (661) BBS…"
+description: "New leads: (658) Griffith knot-line promotion — maker knot pages for High Mountain/Silvertip/boar/horse + knot-shard entries and brush-cluster folds. (659) Griffith own-label Barber Shop soap +…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (660) BBS catalog cleanup — Byzantio promotion, Nile Lotus duplicate fold, Holy Gail→Holy Grail, Chessmaster entry, aftershave companions, brand-variant canonicalization. (661) BBS owner/founding + Epsilon Edition enumeration + base-generation chronology.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (658) Griffith knot-line promotion — maker knot pages for High Mountain/Silvertip/boar/horse + knot-shard entries and brush-cluster folds. (659) Griffith own-label Barber Shop soap + "Griffith 15/16 Silver Steel" handmade-vs-restored identity.

@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 60)"
-description: "New leads: (694) Noxzema catalog cleanup — skincare entry for Classic Clean/Original cleanser (81 preshave rows), verify Protective Shave Cocoa Butter + Crema Rasatura Perfetta via EU retailer pages,…"
+description: "New leads: (692) Rogue catalog cleanup — Fiesole 1908 + Mousse Illuminee Grand Cru + Bonded/Absolue de Mousse/Tuberose & Moss entries, Mousse Illuminee verified-duplicate fold, Rogue/Rogue Perfumery…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (694) Noxzema catalog cleanup — skincare entry for Classic Clean/Original cleanser (81 preshave rows), verify Protective Shave Cocoa Butter + Crema Rasatura Perfetta via EU retailer pages, Yellow Tube identity (mattg_10 2023, tube vs foam), bare aftershave row placement. (695) Noxzema regional rights map — Conter/Sodalis Italy role, Sarantis export reach, US Evermark shave revival (Bikini Shave & Trim seen in retail listings) vs Medicated Shave death date.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (692) Rogue catalog cleanup — Fiesole 1908 + Mousse Illuminee Grand Cru + Bonded/Absolue de Mousse/Tuberose & Moss entries, Mousse Illuminee verified-duplicate fold, Rogue/Rogue Perfumery brand-form unification, unverified roster promotion (40 Rogue, Flos Mortis, Le Canotier, Jasmin Antique, Champs Lunaires). (693) Rogue chronology/location — California→Idaho move date, discontinued roster (40 Rogue, Flos Mortis, Le Canotier absent from maker store Dec 2026), Reserve line future releases.

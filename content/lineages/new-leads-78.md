@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 77)"
-description: "New leads: (732) Titan launch-date pin + current-coating pack-photo check (first dataset use 2018-10-16; no dated launch source found; B&B review thread 586949 date unpinned; a 2025/2026 Titan tuck…"
+description: "New leads: (728) Oumo catalog build-out — 58 brand-Oumo brush entries, zero verified (promotion route = live maker site); Urkunet Assassin razor entry (alias the \"Uruknet\" spelling);…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (732) Titan launch-date pin + current-coating pack-photo check (first dataset use 2018-10-16; no dated launch source found; B&B review thread 586949 date unpinned; a 2025/2026 Titan tuck photo would settle whether current production is coated — RBC still lists PTFE while the 2022 catalog lists no coating). (733) Dorco "HQ" label meaning + the 1955-vs-1959 founding discrepancy (see above).
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (728) Oumo catalog build-out — 58 brand-Oumo brush entries, zero verified (promotion route = live maker site); Urkunet Assassin razor entry (alias the "Uruknet" spelling); Maggard-SHD-vs-Oumo-SHD trap; Mother Lode non-Oumo origin. (729) Oumo open pins — Wilkinson Sword OUMO single-author string (gorgbob, 112 rows — re-knot or product?); LOD expansion; O4 meaning; E-6 Epoch-vs-Emperor prefix; Urkunet sub-brand name/website; SE razor launch (scheduled summer 2026 — did it ship?); Mother Lode origin (who first sold it); Carry surname.

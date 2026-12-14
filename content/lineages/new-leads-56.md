@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 55)"
-description: "New leads: (682) Moon Soaps retired/renamed scents — Sorrento (dataset ends 2022-05, only unverified catalog clusters), Tobacco Leaf croap strings (2026, 2 rows) vs Tobacco Flower, and current maker…"
+description: "New leads: (680) Stone Field closure/reopening exact years + current own-brand roster/base maker per scent (North of Fifty, Lucky 54, No. 37, Hangar 37, Eddie's, No. 10, No. 66). (681) Stone Field…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (682) Moon Soaps retired/renamed scents — Sorrento (dataset ends 2022-05, only unverified catalog clusters), Tobacco Leaf croap strings (2026, 2 rows) vs Tobacco Flower, and current maker roster vs dataset roster. (683) Moon Soaps catalog duplicate folds — bare vs "Shaving Soap 6oz"/"Aftershave Splash 4oz" verified pairs, Amaretto/Amaretto Speciale aftershave, Trade Winds/Tradewinds, Moon Soap Co./Company brand variants; balm entries missing for most scents despite 305 balm-field rows.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (680) Stone Field closure/reopening exact years + current own-brand roster/base maker per scent (North of Fifty, Lucky 54, No. 37, Hangar 37, Eddie's, No. 10, No. 66). (681) Stone Field aftershave/preshave catalog promotion — North of Fifty pre-shave oil (55 preshave hits, no entry) and splash/balm entries from maker pages, splitting Omega-alum composites.

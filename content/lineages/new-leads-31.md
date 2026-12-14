@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 30)"
-description: "New leads: (624) Roman Kamlash / Raido Star Blades maker evidence route — location/status, maker page or labeled photo for a verified brand-level entry. (625) Catalog cleanup — fold the 4 brand-null…"
+description: "New leads: (622) Valentini Garage Works maker evidence route — identity/location/status, maker social/store page or labeled photo; recheck if more authors/rows appear. (623) Catalog treatment —…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (624) [[people/roman-kamlash|Roman Kamlash]] / Raido Star Blades maker evidence route — location/status, maker page or labeled photo for a verified brand-level entry. (625) Catalog cleanup — fold the 4 brand-null Roman Kamlash clusters + Sabre/Classic W&B rows into the Raido Star brand group; decide brand-of-record and P-19 model treatment (Achilles/Avalon/Sabre/Akbar/Eva/Kasva/Ikigal/Degenerate Kamisori).
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (622) Valentini Garage Works maker evidence route — identity/location/status, maker social/store page or labeled photo; recheck if more authors/rows appear. (623) Catalog treatment — brand-level entry vs P-19 custom-commission handling for the 2 Bull Nose rows once maker evidence lands; do not create a verified entry on strings alone.

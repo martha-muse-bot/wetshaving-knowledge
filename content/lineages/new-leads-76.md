@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 75)"
-description: "New leads: (726) Atlas evidence route — bottle photo / in-store sighting / Wayback of oldnavy.gap.com men's cologne pages; pin launch date, notes, and whether Drift/Atlas were a second ON wave. (727)…"
+description: "New leads: (724) Eleven catalog cleanup — aftershave format split (balm vs splash vs facial toner aliases folded together), Olive Musk & Citrus promotion, Agrume/Cremoso/Pulito/Terroso pins,…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (726) Atlas evidence route — bottle photo / in-store sighting / Wayback of oldnavy.gap.com men's cologne pages; pin launch date, notes, and whether Drift/Atlas were a second ON wave. (727) Kindred Goods current status — survives alongside Beauty Co.? O.N.L.Y. rebrand confirmation; later-scent roster verification from a retailer listing; Tru Fragrance's ongoing role.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (724) Eleven catalog cleanup — aftershave format split (balm vs splash vs facial toner aliases folded together), Olive Musk & Citrus promotion, Agrume/Cremoso/Pulito/Terroso pins, Arancione vs Organic Sweet Orange identity. (725) Paolo surname/location, exact rename year, Julien base debut, Le Intense/Olive Musk roster.

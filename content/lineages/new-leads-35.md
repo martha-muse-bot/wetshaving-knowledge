@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 34)"
-description: "New leads: (636) FlyDear primary evidence + catalog fold — maker/supplier page or readable tuck photo naming FlyDear Super Platinum; fold 7 clusters, settle bare FlyDear alias; check Ewanto label…"
+description: "New leads: (632) Lustray catalog cleanup — verify Blue Spice/Spice/Bay Rum/Coachman on maker/retailer evidence, fold composite cluster, settle brand-of-record (Lustray vs Clubman Pinaud Lustray)…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (636) FlyDear primary evidence + catalog fold — maker/supplier page or readable tuck photo naming FlyDear Super Platinum; fold 7 clusters, settle bare FlyDear alias; check Ewanto label claim. (637) Xirui sibling harvest — Matgicol (9 rows) and Rhinoceros XR vs A77 format split (11 rows) catalog entries/evidence; Doreo same-maker question from B&B thread.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (632) Lustray catalog cleanup — verify Blue Spice/Spice/Bay Rum/Coachman on maker/retailer evidence, fold composite cluster, settle brand-of-record (Lustray vs Clubman Pinaud Lustray) consistently across aftershave/fragrance. (633) "Lustray Blue Ice" (2 rows/2 authors) — no external product trace found 2026-12-08; poster conflation of Blue Spice with Aqua Velva Ice Blue, or a discontinued scent? Needs label photo.

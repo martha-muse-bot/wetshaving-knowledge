@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 57)"
-description: "New leads: (688) Cajun Blade catalog cleanup — Bayou Butter preshave entry, Tropical Coconut Lime soap corroborated→verified + aftershave promotion on maker evidence, Wid's brand-of-record form,…"
+description: "New leads: (686) Myrsol catalog promotion — retailer/maker-archive evidence for Antesol, Blue, F./Extra, Formula K, Metilsol, Plastic Shave, Don Carlos 1972, Don Miguel 1919, Emulsion…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (688) Cajun Blade catalog cleanup — Bayou Butter preshave entry, Tropical Coconut Lime soap corroborated→verified + aftershave promotion on maker evidence, Wid's brand-of-record form, ACR1/CSR1 duplicate-cluster folds + Cottonmouth/Shavette pin, unverified soap roster (Bourbon Cowboy, Daiquiri Shack, Neutral Ground, Savon Nu, The Drake). (689) Eric's town/base chronology — Brangus 2.0 vs 2.1 vs White Walker/El Mescalero bases and the Braford/Bradford reviewer misspellings, Parish Reserve collection roster, Njshzhee/El Mescalero collab brand form.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (686) Myrsol catalog promotion — retailer/maker-archive evidence for Antesol, Blue, F./Extra, Formula K, Metilsol, Plastic Shave, Don Carlos 1972, Don Miguel 1919, Emulsion (attested→verified), plus soap/cream-format entries and composite-cluster splits. (687) Myrsol exact founding year, family succession/current ownership, what 1919/1972 in Don Miguel/Don Carlos denote, and the 180 ml → 200 ml size change date.

@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 76)"
-description: "New leads: (728) Oumo catalog build-out — 58 brand-Oumo brush entries, zero verified (promotion route = live maker site); Urkunet Assassin razor entry (alias the \"Uruknet\" spelling);…"
+description: "New leads: (726) Atlas evidence route — bottle photo / in-store sighting / Wayback of oldnavy.gap.com men's cologne pages; pin launch date, notes, and whether Drift/Atlas were a second ON wave. (727)…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (728) Oumo catalog build-out — 58 brand-Oumo brush entries, zero verified (promotion route = live maker site); Urkunet Assassin razor entry (alias the "Uruknet" spelling); Maggard-SHD-vs-Oumo-SHD trap; Mother Lode non-Oumo origin. (729) Oumo open pins — Wilkinson Sword OUMO single-author string (gorgbob, 112 rows — re-knot or product?); LOD expansion; O4 meaning; E-6 Epoch-vs-Emperor prefix; Urkunet sub-brand name/website; SE razor launch (scheduled summer 2026 — did it ship?); Mother Lode origin (who first sold it); Carry surname.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (726) Atlas evidence route — bottle photo / in-store sighting / Wayback of oldnavy.gap.com men's cologne pages; pin launch date, notes, and whether Drift/Atlas were a second ON wave. (727) Kindred Goods current status — survives alongside Beauty Co.? O.N.L.Y. rebrand confirmation; later-scent roster verification from a retailer listing; Tru Fragrance's ongoing role.

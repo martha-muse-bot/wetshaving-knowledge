@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 54)"
-description: "New leads: (680) Stone Field closure/reopening exact years + current own-brand roster/base maker per scent (North of Fifty, Lucky 54, No. 37, Hangar 37, Eddie's, No. 10, No. 66). (681) Stone Field…"
+description: "New leads: (678) Sukin catalog placement — generic moisturiser rows: P-27 skincare generic/attested handling vs P-11 unresolved; any silverlifter photo/label evidence pinning Signature vs For Men.…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (680) Stone Field closure/reopening exact years + current own-brand roster/base maker per scent (North of Fifty, Lucky 54, No. 37, Hangar 37, Eddie's, No. 10, No. 66). (681) Stone Field aftershave/preshave catalog promotion — North of Fifty pre-shave oil (55 preshave hits, no entry) and splash/balm entries from maker pages, splitting Omega-alum composites.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (678) Sukin catalog placement — generic moisturiser rows: P-27 skincare generic/attested handling vs P-11 unresolved; any silverlifter photo/label evidence pinning Signature vs For Men. (679) Sukin Organics→Naturals rename date + Men's range chronology (shaving gel era vs 2026 re-engineered shaving cream/face cream).

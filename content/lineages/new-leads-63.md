@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 62)"
-description: "New leads: (698) Bowl category decision — whether bowls (7,799 rows/750 strings) ever enter the catalog like handles did (P-26 shape: named model/design only, bare-brand unresolved), Brousseau & Dov…"
+description: "New leads: (696) 18.21 catalog — create Glide entry (category placement for a pre/during/post clear gel: preshave vs soap vs aftershave visibility) on maker/retailer evidence, Kelvinator…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (698) Bowl category decision — whether bowls (7,799 rows/750 strings) ever enter the catalog like handles did (P-26 shape: named model/design only, bare-brand unresolved), Brousseau & Dov Sea Dog as test case on maker/TRC evidence. (699) Brousseau & Dov roster/chronology — full design roster beyond TRC's seven, Founder's Edition vs plain/no-graphics version identity, exact Sep-2025 launch date, second-author dataset appearance watch.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (696) 18.21 catalog — create Glide entry (category placement for a pre/during/post clear gel: preshave vs soap vs aftershave visibility) on maker/retailer evidence, Kelvinator composite-string aliases. (697) 18.21 chronology — 2014 vs 2015 launch, Glide launch date, current HQ/ownership after New World, scent roster beyond Sweet Tobacco/Spiced Vanilla/Absolute Mahogany/Noble Oud/Tonka Shadows.

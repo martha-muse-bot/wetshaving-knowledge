@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 31)"
-description: "New leads: (628) Opus catalog cleanup — verify brand on maker page, fold brand-null 12-ball/Black Tie Affair/Djelicatessen/Glo-dot clusters, decide handle-shape vs knot-type entry treatment (P-26).…"
+description: "New leads: (624) Roman Kamlash / Raido Star Blades maker evidence route — location/status, maker page or labeled photo for a verified brand-level entry. (625) Catalog cleanup — fold the 4 brand-null…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (628) Opus catalog cleanup — verify brand on maker page, fold brand-null 12-ball/Black Tie Affair/Djelicatessen/Glo-dot clusters, decide handle-shape vs knot-type entry treatment (P-26). (629) Opus sales channel/location/current status — Squarespace site has about page only in text read; check shop/social links via live browser.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (624) [[people/roman-kamlash|Roman Kamlash]] / Raido Star Blades maker evidence route — location/status, maker page or labeled photo for a verified brand-level entry. (625) Catalog cleanup — fold the 4 brand-null Roman Kamlash clusters + Sabre/Classic W&B rows into the Raido Star brand group; decide brand-of-record and P-19 model treatment (Achilles/Avalon/Sabre/Akbar/Eva/Kasva/Ikigal/Degenerate Kamisori).

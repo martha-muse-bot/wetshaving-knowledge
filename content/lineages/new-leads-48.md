@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 47)"
-description: "New leads: (666) DS Cosmetic catalog promotion — verified entries via AliExpress maker-store listings / archived pages for Jade Tuxedo, Captain, White synthetic, G7/A2S knots, KenSurfs yearly…"
+description: "New leads: (664) Oaken Lab catalog cleanup — fold 2 unverified composite aftershave clusters; decide toner/alcohol-free aftershave strings (split vs descriptor) on label evidence. (665) Oaken Lab…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (666) DS Cosmetic catalog promotion — verified entries via AliExpress maker-store listings / archived pages for Jade Tuxedo, Captain, White synthetic, G7/A2S knots, KenSurfs yearly editions, S9/Z0/D8/T7SE/Mars razors; decide handle/knot split entries. (667) DS Cosmetic corporate identity — confirm/refute Shijiazhuang Dishi parentage + founding year + Charmwise white-label on primary sources.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (664) Oaken Lab catalog cleanup — fold 2 unverified composite aftershave clusters; decide toner/alcohol-free aftershave strings (split vs descriptor) on label evidence. (665) Oaken Lab shaving-line current status + Serious Moonlight grooming launch date + Before Moonrise/Narikela format check (perfume-only?).

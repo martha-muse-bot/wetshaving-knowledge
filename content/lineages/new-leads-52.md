@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 51)"
-description: "New leads: (674) Back to Basics catalog cleanup — fold bare corroborated cluster into verified glycerin entry (single-product maker, same sole author), refresh attestation 251→266. (675) Founding…"
+description: "New leads: (672) American Crew catalog cleanup — map aftershave balm/daily balm/moisturizer strings to All-In-One Face Balm SPF 15 vs Post-Shave Cooling Lotion, Toner string to Revitalizing Toner,…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (674) Back to Basics catalog cleanup — fold bare corroborated cluster into verified glycerin entry (single-product maker, same sole author), refresh attestation 251→266. (675) Founding year + "Back to the Basics" vs "Back to Basics" name chronology (press vs maker site) and whether maker sells any other shave/men's products dataset strings could hit.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (672) American Crew catalog cleanup — map aftershave balm/daily balm/moisturizer strings to All-In-One Face Balm SPF 15 vs Post-Shave Cooling Lotion, Toner string to Revitalizing Toner, decide preshave-oil/skincare placement for Ultra Gliding Shave Oil, verify via Ulta/TRC pages. (673) "Lubricating Shave Oil" (older retailer copy) vs current "Ultra Gliding Shave Oil" rename/formula chronology + Tea Tree balm product identity.

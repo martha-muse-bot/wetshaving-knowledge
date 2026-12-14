@@ -1,6 +1,6 @@
 ---
 title: "New leads (lineages 78)"
-description: "New leads: (736) pin silhouettes 8/9 — Traveler (dataset 5 rows, 1 author, first 2026-04-25) vs Quasar / Supernova (B&B mentions) as shapes vs colorways; Hydria/Imperial launch watch. (737) Trotter…"
+description: "New leads: (732) Titan launch-date pin + current-coating pack-photo check (first dataset use 2018-10-16; no dated launch source found; B&B review thread 586949 date unpinned; a 2025/2026 Titan tuck…"
 tags:
   - lineages
   - unknown
@@ -10,4 +10,4 @@ source: "lineages.md"
 
 *Confidence: unknown · Source: [[lineages|Lineages]]*
 
-**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (736) pin silhouettes #8/#9 — Traveler (dataset 5 rows, 1 author, first 2026-04-25) vs Quasar / Supernova (B&B mentions) as shapes vs colorways; Hydria/Imperial launch watch. (737) Trotter start-date pin + Bellingham corroboration — read the Latherhog interview (cited in ShaveSplash, not yet surfaced in search); first-sale/drop date (maker ~late 2019/2020, first dataset row 2022-01-18). Parked mini-thread (not numbered): **TroyCraft** — 2 brush rows / 2 authors (2022-11-02 "[TroyCraft 24mm Maggard SHD]" imgur-linked; 2026-12-11 silverlifter "TroyCraft Unbleached Boar") — small custom handle maker, unresearched. **One Blessed Ace Farm** — 1 row (B_S80, 2026-12-11, goat milk balm), too thin to pursue.
+**[[lineages/new-leads|[[lineages/new-lead|New lead]]s]]:** (732) Titan launch-date pin + current-coating pack-photo check (first dataset use 2018-10-16; no dated launch source found; B&B review thread 586949 date unpinned; a 2025/2026 Titan tuck photo would settle whether current production is coated — RBC still lists PTFE while the 2022 catalog lists no coating). (733) Dorco "HQ" label meaning + the 1955-vs-1959 founding discrepancy (see above).
