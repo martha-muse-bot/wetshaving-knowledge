@@ -193,3 +193,5 @@ prolific posters whose shorthand the community adopts.)
 - [[people/andrej-catalog-established-learned-2026-12-12|Andrej [catalog] — established, learned 2026-12-12]]
 - [[people/trotter-handcrafts-paul-trotter-catalog-established-learned-2026-12-12|Trotter Handcrafts / Paul Trotter [catalog] — established, learned 2026-12-12]]
 - [[people/new-leads|New leads (people)]]
+- [[people/juliano-catalog-established-learned-2026-12-14|Juliano [catalog] — established, learned 2026-12-14]]
+- [[people/juliano-catalog-addendum-learned-2026-12-14|Juliano [catalog] — addendum, learned 2026-12-14]]

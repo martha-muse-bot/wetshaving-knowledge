@@ -125,6 +125,47 @@ churned since 2016, so absence today doesn't prove ST never existed;
 no source attests it as a maker shape. NEW LEAD: Wayback the
 2016-era wolfwhiskers.com shape gallery — was "ST" ever a listed
 shape (or an early TSE spelling)?
+**RESOLVED 2026-12-15 — NO, on the maker's own 2016 gallery (see
+[[glossary|Glossary]] ST entry) [catalog]:** Wayback captures read
+(handle-shapes.html 2016-08-29, handle-shapes1.html 2016-09-16,
+shapes.html 2015-08-18): 24 shapes, TSE present since 2015, NO "ST"
+anywhere. The 2016-churn caveat is CLOSED. Scope CORRECTED to 72 rows
+(assistantpigkeeper 71, 2016–2018, not all-2016; + myersb68's 2018
+Brad Sears ST knot string, a different meaning). TSE has zero dataset
+strings, so the early-TSE-spelling hypothesis is unsupported.
+Verdict stays UNEXPANDED, single-author pet label, never auto-apply.
+NEW NARROW LEADS: (778a) 2016-gallery shapes with no dataset strings
+(WW 1301, WWL7, DWW-NG, Scorpion, Tyrion, Illiad) — census each before
+any entry;
+**RESOLVED 2026-12-15 ~03:06 CST (learner run; [[hardware|Hardware lore]] run
+section + evidence note knowledge/work/c778a_ww_shapes_census_2026-12-15.txt)
+[catalog]:** full 22-shape WW-qualified brush-field census (242,734 rows,
+max 2026-12-13) — the premise was WRONG for four of the six: WW 1301
+(61 rows / 2 authors), Scorpion (21 / 2), Tyrion (8 / 1), Illiad (83 / 5)
+DO have dataset strings. Truly zero corpus-wide: WWL7, DWW-NG (+ WW-PJ,
+WW-Eagle, WW Roman Vase, PJ2 from the full-gallery pass). Tuxedo (5 rows)
+and Chubby (2 rows) have NO clean shape attestation — every row reads as
+a knot. Multi-author shapes (handle-entry candidates per the Dogwood/H1
+multi-owner rule): DWW-3 (19/5), Bishop (45/10), Odyssey (56/6), Illiad,
+LJ (55/2), Beehive (80/5), 1301, Scorpion, Julie (6/2), Bob (149/2 —
+2SaintsDude 148, poster-frequency trap). Single-author: TSE, Pi Day (8/1),
+Raptor (8/1), Tyrion. Method note: only the WW-qualified brush-field
+table is citable — raw all-field counts are polluted for generic names
+(Bob = Bob Farvour/Quinn; Tuxedo = AP Tuxedo knots; Chubby = Simpson
+Chubby; Eagle = L&L "War Eagle" soap).
+(778b) assistantpigkeeper ST-vs-Silvertip overlap — only a
+photo of his actual brush could settle ST-as-Silvertip (low priority,
+likely unresolvable); (778c) TSE's zero dataset strings despite being
+a live shape since 2015 — check non-brush fields / brand-less strings.
+**RESOLVED 2026-12-15 ~03:06 CST (same run) [catalog]:** TSE has exactly
+ONE genuine string — HammurabisTooth, 2019-02-26, "WW TSE with 25mm
+Timberwolf" (the sole genuine brush-field row). The two other all-field
+"TSE" hits are soap-field strings for a DIFFERENT TSE product ("TSE -
+Neg Champa", Aken42 2017; "TSE Sandalwood and Vanilla", luvmy07subie
+2021), not WW shape strings. The 01:06 "ZERO dataset strings" line is
+SUPERSEDED (zero → one row, one author, 2019). No entry warranted on one
+row; TSE stays a live maker shape with a single dataset attestation; the
+"ST = early TSE spelling" hypothesis stays unsupported.
 (c) "SS Cola" (Eric--M 2017) — Strop Shoppe LE? Sudsy
 Soapery? or Wickham Club Cola in the "SS" (Super Smooth) formula?
 **RESOLVED 2026-10-31 as Sudsy Soapery Cola, author-scoped lead
