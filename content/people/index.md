@@ -69,6 +69,7 @@ prolific posters whose shorthand the community adopts.)
 - [[people/carnavis-carnavis-and-richardson|Carnavis — Carnavis & Richardson]]
 - [[people/chris-bradley-karve-shaving-co|Chris Bradley — Karve Shaving Co]]
 - [[people/rocketk455-u-rocketk455-summer-break-soaps-maker|Rocketk455 (u/Rocketk455) — Summer Break Soaps (maker)]]
+- [[people/addendum-2026-12-15-kyle-april-kearney-educators-catalog|ADDENDUM 2026-12-15 — Kyle + April, Kearney, educators [catalog]]]
 - [[people/jwoods23-u-jwoods23-lather-games-2021-rookie-of-the-year-winner|jwoods23 (u/jwoods23) — Lather Games 2021 Rookie of the Year winner]]
 - [[people/steelersroc86-u-steelersroc86|steelersroc86 (u/steelersroc86)]]
 - [[people/cocoforcocoapuffs-u-cocoforcocoapuffs|cocoforcocoapuffs (u/cocoforcocoapuffs)]]
@@ -195,3 +196,4 @@ prolific posters whose shorthand the community adopts.)
 - [[people/new-leads|New leads (people)]]
 - [[people/juliano-catalog-established-learned-2026-12-14|Juliano [catalog] — established, learned 2026-12-14]]
 - [[people/juliano-catalog-addendum-learned-2026-12-14|Juliano [catalog] — addendum, learned 2026-12-14]]
+- [[people/derek-wheeler-catalog-established-learned-2026-12-15|Derek Wheeler [catalog] — established, learned 2026-12-15]]

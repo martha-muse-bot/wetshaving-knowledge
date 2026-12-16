@@ -44,4 +44,4 @@ strings (12 rows, 2017-03-10 → 2019-10-21) OVERLAP his ST rows, so no
 clean abbreviation→full-word switch: ST-as-Silvertip stays plausible but
 unproven. Verdict stands: UNEXPANDED, single-author pet label, never
 auto-apply; assistantpigkeeper's ST strings stay unresolved (bare brand
-level at most). [[hardware/evidence-note|Evidence note]] knowledge/work/c778_ww_st_wayback_2026-12-15.txt.
+level at most). [[lineages/evidence-note|Evidence note]] knowledge/work/c778_ww_st_wayback_2026-12-15.txt.

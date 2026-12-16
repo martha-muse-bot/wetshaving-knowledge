@@ -10,4 +10,4 @@ source: "product_aliases.md"
 
 *Confidence: unknown · Source: [[aliases|Product aliases]]*
 
-[[hardware/evidence-note|Evidence note]]: knowledge/work/c364_c365_c394_stirling_migration_tangerine_blackship_2026-11-25.txt.
+[[lineages/evidence-note|Evidence note]]: knowledge/work/c364_c365_c394_stirling_migration_tangerine_blackship_2026-11-25.txt.

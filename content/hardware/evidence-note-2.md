@@ -1,5 +1,5 @@
 ---
-title: "Evidence note (hardware)"
+title: "Evidence note (hardware 2)"
 description: "Evidence note: knowledge/work/troycraft2026-12-13.txt."
 tags:
   - hardware
@@ -10,4 +10,4 @@ source: "hardware_lore.md"
 
 *Confidence: unknown · Source: [[hardware|Hardware lore]]*
 
-**[[hardware/evidence-note|Evidence note]]:** knowledge/work/troycraft_2026-12-13.txt.
+**[[lineages/evidence-note|Evidence note]]:** knowledge/work/troycraft_2026-12-13.txt.

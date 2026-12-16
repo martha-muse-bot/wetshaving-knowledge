@@ -454,6 +454,237 @@ label). **(c4-narrow-282) narrowed, not resolved:** OnionMiasma was a
 top-rookie contender in LG 2023 (Jul 29, 2023 thread) but no placement
 is named anywhere checked; the LG 2023 awards announcement post is
 still unfound — live-browser route.
+**ADDENDUM 2026-12-15 — founders, launch set, current status [catalog]:**
+**Kyle + wife April**, Kearney, Nebraska; both work in education
+(maker's own Damn Fine Shave intro post, Nov 2018, user
+summerbreaksoaps: "My name is Kyle. I, along with my wife, make up
+Summer Break Soaps. We both work in and are passionate about
+education"; corroborated by djudge.me Lather Games 2025: "a husband
+(Kyle) and wife (April) duo making solid shaving products out of
+Kearney, Nebraska"). **The "real name unpinned" line in people.md is
+superseded — Kyle is maker-attested.** Launch scents were FOUR:
+Teacher's Pet, History 101, Brain Break, Shh! (unscented) — djudge:
+"When established in March of 2018, they initially only offered four
+scents"; rocketk455's own Feb 13–16, 2018 SOTD reveals match. **Still
+ACTIVE Dec 2026:** maker site live (Shopify, 66 products, newest
+created 2026-07-19 Evergreen Bath Soap); shampoo bars added Jul 2026;
+also sells blades + Maggard knots. Maker-attested scent range: the four
+launch scents + Picture Day, Field Day, Cannonball!, Daydream, Prom
+King, Rope Swing, Steady, Trouble Maker, Valedictorian, Woodshop,
+Homecoming, Bell Ringer, Winter Break, Evergreen, Everything Nice,
+Recess, Back to School, Remote Learning, ROTY (annual). Soap $20 /
+aftershave $20 / EdP $40 / bath soap $6.50. **Catalog:** verified
+soap + aftershave entries exist ONLY for Bell Ringer, History 101,
+Picture Day, Teacher's Pet — the rest of the range sits in unverified
+clusters; entries owed (798, validators).
+**ADDENDUM 2026-12-15 — the Rad Dinosaur Creations × SBS collab
+[catalog]:** TWELVE virtue-named brush handles, part of the **"Steady"
+release** in collaboration with **r/Wetshaving's 4th Annual Shave
+Against Suicide** — "the majority of the profits from these brushes
+will be donated to the **JED Foundation**" (maker copy on every handle
+page). All created 2025-09-06, published 2025-09-12 on
+summerbreaksoaps.com, all sold out: Connection $125, Joy $150,
+Compassion $150, Patience $125, Optimism $150, Authenticity $125,
+Serenity $150, Gratitude $150, Honesty $150, Empathy $150, Courage
+$150, Resilience $150. Construction: resin handle poured by one maker
+and turned by the other, roles SWAPPING per handle (Joy: poured by
+Kyle/SBS, turned by Nate/RDC; Courage + Resilience: poured by Nate,
+turned by Kyle); each with an RDC 26mm High Mountain Rex Silvertip
+knot + "a special coin designed for the collaboration." Dataset
+attestations (brush field, max 2026-12-14): Joy 19 rows / 1 author
+(lakes1964), Courage 35 / 1 (AdWorried2804), Resilience 5 / 1
+(hugbckt), Honesty 9 / 1 (brokenjaw622), Optimism 1 / 1; ZERO rows for
+Connection, Compassion, Patience, Authenticity, Serenity, Gratitude,
+Empathy — first-string watch (797). **No handle entry is owed for any
+of the twelve** — all five attested handles are single-author,
+consistent with the (791) RDC census; the series is a lineage fact,
+and the knot in every handle is the owed High Mountain Rex entry
+(793). **CORRECTION:** "Honesty" was filed among "new RDC colorway
+names" in the 13:06 run — it is a collab handle, not an RDC colorway
+(same for the other four attested virtues). **TRAP:** bare "Courage"
+is TWO products — DG Jefferson "Dumb Courage" (2021, ~30 rows) vs
+RDC×SBS Courage (2026, 35 rows, AdWorried2804 only); year + co-makers
+decide, never fold across the two. Full evidence note:
+knowledge/work/c796_sbs_rdc_collab_2026-12-15.txt.
+**ADDENDUM 2026-12-15 — the SBS handle line: Nebraska-town naming
+[catalog]:** **RESOLVED (796).** SBS handles are named after Nebraska
+places — established by full-corpus census (3,606 brush rows / 83
+authors, max 2026-12-14; 75 named handles) + verification against
+Wikipedia's List of municipalities in Nebraska (528 municipalities).
+Verified towns include Kearney (maker's home city), Hastings, Geneva,
+Ord, Grant, Tekamah, Crofton, Pierce, Albion, Stanton, Ponca, Tilden,
+Hooper, Kimball, Alvo, Elyria, Burton (pop. 11), Verdel, Naponee,
+Steinauer, Barada (pop. 19), Naper, Murdock, Decatur, Cowles (pop.
+21), Ohiowa, Elsie, Cushing, Leigh, Sprague, Garland, Springview,
+Memphis (pop. 109), Ogallala, Gresham — plus unincorporated Nebraska
+places Seneca (Thomas Co., disincorporated 2014) and Sheridan (Wheeler
+Co. ghost town), and county-only names (Nemaha, Boyd, Cass, Knox,
+Dundy, Hamilton, Otoe). Council Bluffs is the Iowa border-town
+exception. **H1 multi-author handle-entry candidates** (catalog has
+ZERO verified SBS brush entries, ZERO handle-shard entries; candidates
+map onto existing unverified clusters): Crofton 62 rows / 4 authors
+(strongest), Naponee 16 / 3, Geneva 70 / 2, Steinauer 36 / 2, Barada
+24 / 2, Seneca 17 / 2, Elsie 2 / 2 (thin), Zuma Tower 16 / 2
+(non-town name). **Kearney is NOT a candidate** — its 2 authors are
+rocketk455 (Kyle, the maker) + rocketk456 (his second account, 3 rows)
+— same-household trap. **Single-owner traps:** Maize 318/1 (scribe__),
+Confidence 207/1 (maker), DeMaranville 149/1 (maker's own purple
+handle), Alvo 109/1, Ord 94/1, Grant 84/1, Tekamah 81/1, Elyria 59/1,
+Burton 54/1, Sheridan 64/1 — never an entry on volume alone. Maize is
+NOT a Nebraska town (Maize is in Kansas) — corn-color reading is a
+lead. **Non-town names:** Mood Indigo (45/1, OnionMiasma — never fold
+into HoM Mood Indigo), Rope Swing (41/1, scent-matched handle),
+Kindergarden (~33/1, Ythin — school-theme), Alive (3/1), Zuma Tower,
+Hopper, Devaney, Rimington, Napier, Tommy, Archie. **Maker-side:** Kyle
+turns handles since ~2020 (first strings Jun 2020; B&B Apr 2021: "the
+maker of Summer Break Soaps is turning some cool handles now too");
+sold via DROPS; the maker site lists NO own-brand handles (the
+"Shaving Brushes" collection holds only the 12 RDC collab handles, all
+sold out) — own-brand handles are delisted between drops. Knots are
+third-party throughout (DG B-series dominant, Maggard, TurnNShave, AP,
+Zenith, Griffith, Omega, Oumo, Boti) — split credit; no SBS house
+knot. Full evidence note: knowledge/work/c796_sbs_handles_2026-12-15.txt.
+**New leads:** (799) "GP" expansion; (800) "DeMaranville" derivation;
+(801) "Maize" derivation; (802) SBS handle drop history (Wayback CDX
+retry — IA was offline this run); (803) Zuma Tower same-handle check;
+(804) "Confidence" virtue series?; (805) Elk/Devaney/Rimington
+derivations; (806) H1-candidate drop prices/shapes.
+**ADDENDUM 2026-12-15 ~19:06 — (805) RESOLVED [catalog]:**
+"Elk" corrected to **Elkhorn, Nebraska** — there is no bare-"Elk"
+handle; the strings are "Elk Horn" (24 rows) + "Elkhorn" (5 rows),
+one Ramjet615 handle, 28mm Maggard Boar (Elk Horn, Iowa stays the
+alternate spelling-match; the Elk Creek lead is retired — real
+village, zero strings). **Devaney + Rimington = Nebraska football
+legends (LEAD, strong):** Bob Devaney (head coach 1962–72, two
+national titles) and Dave Rimington (center 1979–82, only two-time
+Outland winner, Rimington Trophy namesake); neither is a Nebraska
+place name; maker attestation still wanted. **BONUS — Berwyn:**
+the (796) census missed a 76th handle name — 6 rows / 2 authors
+(Tonality, Priusaurus), Berwyn, Nebraska (Custer Co. village, pop.
+75); joins the H1 candidates (thin, 6/2). The (796) name list is a
+lower bound, not a census. **New leads:** (807) SBS name-extraction
+completeness re-check (independent pass); (808) maker attestation
+for the Devaney/Rimington readings (drop posts / IG). Full evidence
+note: knowledge/work/c805_sbs_derivations_2026-12-15.txt.
+**ADDENDUM 2026-12-15 ~23:06 — (812) RESOLVED: SBS drop history 2021+
+batches [catalog]:** Wayback CDX 2021–2023 holds exactly TWO captures
+(2021-01-29, already read; 2023-08-12) — the 2021→2023 gap is a Wayback
+gap, not a no-batch gap. **2023 batch** (photos 2023-07-21, all $50.00):
+Mitchell 26mm (sold out), Oxford 28mm (sold out), Shickley 26mm
+(available), Tobias 28mm (sold out) — ALL FOUR zero SBS dataset rows,
+Wayback-only. **2024 batch** (photos 2024-08-17; $54/$60): Belden 26mm
+$60, Bellevue 26mm $60, Elyria 28mm $54, Gresham 28mm $54, Nemaha 28mm
+$60, Ord 26mm $54, Royal 26mm $60, Solich 28mm $60, Union 26mm $60 —
+7 of 9 sold out by 2024-09-13 (Elyria + Ord still available), ALL 9
+sold out by 2024-12-01. Dataset: Belden/Bellevue/Royal/Solich/Union
+zero rows; Elyria 64/1 (snoo-ting), Gresham 1/1, Nemaha 29/1, Ord 104/1
+(all single-author; no new H1 candidates). **Price ladder:** $45
+(2020–21) → $50 (2023) → $54/$60 (2024); the 2024 split has no pinned
+rule (not knot size alone). **Wayback-only SBS handle names now 17**
+(2020/21 eight + 2023 four + 2024 five); known names ≈ 110
+dataset-attested + 17 = ~127. **Solich = third football legend (LEAD,
+strong):** not a Nebraska place (absent from both the municipality and
+unincorporated lists); Frank Solich, Nebraska head coach 1998–2003,
+Hall of Fame 2024 — joins Devaney and Rimington; maker attestation
+still wanted for all three (808). **Tobias trap:** bare "Tobias" brush
+strings are DG Jefferson Tobias (73 rows), never SBS. **Union/Bellevue
+mislabel (814):** the 2024 snapshot's `union-26mm` listing carries alt
+"Bellevue (26mm)" — maker-side slug/alt mismatch, unresolved.
+**Count corrections:** Ord 94/1 → 104/1; Elyria 59/1 → 64/1. **New
+leads:** (813) SBS 2025+ drop history (no 2025 CDX captures; recheck);
+(814) Union/Bellevue mislabel; (815) 2023 batch sold yet zero dataset
+rows — which channel?; (816) 2024 $54 vs $60 price rule. Full evidence
+note: knowledge/work/c812_sbs_drop_history_2026-12-15.txt.
+**ADDENDUM 2026-12-16 ~01:06 — (813) RESOLVED: SBS 2025 drop history;
+(814)/(815)/(816) RESOLVED [catalog]:** the (812) "no 2025 CDX captures"
+line is WRONG — a recheck finds SIX 2025–2026 captures (2025-03-16,
+2025-06-15, 2025-07-31, 2025-09-17, 2025-10-08, 2026-11-29); the (812)
+query was range-limited to 2021–2023. **July 2025 town batch** (photos
+2025-07-02, all $65.00, ALL EIGHT sold out by 2025-07-31): Banner 26mm,
+De Witt 26mm, Hardy 28mm, Indianola 26mm, Loup 28mm, Sprague 28mm, Tommy
+28mm, Verdel 26mm. Launch bracket 2025-07-02 → first dataset use
+2025-07-16 (Tommy). Dataset: Banner/De Witt/Indianola/Loup ZERO rows
+(Wayback-only); Hardy 4/1, Sprague 31/1, Tommy 18/1, Verdel 32/1 (all
+single-author — NO new H1 candidates). **Derivations** (Wikipedia
+528-municipality list, name column): De Witt (Saline village), Hardy
+(Nuckolls village), Indianola (Red Willow city), Sprague (Lancaster
+village), Verdel (Knox village) are municipalities; **Banner = Banner
+County** (not a municipality — county-name pattern, same as Hitchcock);
+**Loup = shortened Loup City** (Sherman Co. city; lead) or Loup County /
+River; **Tommy = first-name handle, NOT a place** (sixth first-name
+handle — see (811)). **September 2025 RDC×SBS "Steady" collab** (12
+virtue handles, created 2025-09-06, launched all $150; Connection /
+Patience / Authenticity repriced to $125 by 2025-10-08; all sold out):
+Authenticity, Compassion, Connection, Courage, Empathy, Gratitude,
+Honesty, Joy, Optimism, Patience, Resilience, Serenity. **No 2026 town
+batch** (2026-11-29 snapshot page 1 is still the collab). **Price ladder
+extended:** $45 (2020–21) → $50 (2023) → $54/$60 (2024) → $65 (2025) →
+$125/$150 (collab). **Wayback-only SBS handle names now 21** (17 +
+Banner/De Witt/Indianola/Loup); known names ≈ 110 dataset-attested + 21
+= ~131. **Live store (2026-12-16):** 66 products, ZERO town-handle
+brushes listed — the maker DELETES sold-out handle listings (sold-out
+collab virtues stay listed, so deletion is the town-handle treatment);
+Wayback is the only record for sold-out handles. Store still ACTIVE in
+2026 (Evergreen Bath Soap 2026-07-19, new shampoo bars, blades). **Steady
+scent line** (created 2025-08-02): Steady Shaving Soap + Aftershave
+still AVAILABLE ($20); bath soap + EdP sold out. **(814) RESOLVED:**
+Union and Bellevue are TWO distinct products — Mar 2025 pixel JSON shows
+"Bellevue (26mm)" $60 at /products/union-26mm AND "Union (26mm)" $60 at
+/products/union-26mm-1 (Bellevue was created first by duplicating the
+Union listing and inheriting its slug); title is authoritative; the
+"mislabel" framing is RETIRED. **(815) RESOLVED (negative):** the 2023
+batch sold through the maker store (3 of 4 sold out by 2023-08-12) — no
+alternate channel evidenced; zero dataset rows = no poster uptake, same
+as the other Wayback-only names. **(816) RESOLVED (negative):** the 2024
+$54 vs $60 split tracks NEITHER knot size NOR knot type ($54: Elyria TNS
+v9 badger, Ord TnS Quartermoon synthetic, Gresham Maggard Mixed; $60:
+Nemaha Maggard SHD badger) — no observable product attribute explains
+it; likely a maker pricing choice, unpinnable from public evidence.
+**Catalog traps:** the collab virtues carry HANDLE/TITLE swaps
+("Courage" handle = ...-empathy, "Empathy" handle = ...-empathy-1,
+"Resilience" handle = ...-resilient) — key on TITLE, never handle; the
+Steady collab's brand of record (RDC×SBS joint) is unsettled — new lead
+(818), do not fold into SBS-only or RDC-only entries without a ruling.
+**Count reconciliation:** the (812) figures Ord 104/1 and Elyria 64/1
+STAND — a "summer"-only census filter misses the "SBS"-abbreviated rows
+(10 Ord + 5 Elyria); SBS censuses must accept the SBS token. **New
+leads:** (817) SBS 2026 drop watch; (818) Steady line brand of record;
+(819) collab $125-vs-$150 split reason; (820) unread 2024-12-12/28
+snapshots (low priority); (821) Boyd = Boyd County derivation. (810)
+Loper STILL OPEN; (808) football-legend maker attestation STILL OPEN.
+Full evidence note: knowledge/work/c813_sbs_2025_drops_2026-12-16.txt.
+**ADDENDUM 2026-12-16 ~05:06 — (818) RESOLVED: Steady scent line is
+SBS-only, NOT a joint RDC×SBS product; (821) RESOLVED: Boyd = Boyd
+County [catalog]:** the P-16 Reading B joint pattern does NOT extend
+from the virtue handles to the scent line. Maker-side (live
+summerbreaksoaps.com/products.json, 2026-12-16): all four Steady scent
+products are vendor "Summer Break Soaps", created 2025-08-02, published
+2025-08-16, in Kyle's first-person voice ("the anchor of my life and
+career... permanently etched onto my right forearm"), notes peach
+(lead) + cedar + black pepper, expanding to apricot, amber, neroli —
+and "Rad Dinosaur" / "dinosaur" / "RDC" appear ZERO times in any of the
+four scent-product descriptions, while the brush listings carry the
+joint title ("Rad Dinosaur Creations x Summer Break Soaps -
+< Virtue>") and the pour/turn + knot credit. Dataset corroboration
+(full corpus, 242,784 rows): soap 252 rows / aftershave 166 / fragrance
+102 — EVERY string credits Summer Break Soaps, zero RDC attributions.
+**Catalog guidance:** the four Steady scent entries (soap $20 avail,
+aftershave $20 avail, bath soap $6.50 sold out, EdP 50 mL $40 sold out)
+are SBS-only; never fold a Steady scent string into an RDC entry and
+never create a joint "RDC×SBS Steady" scent entry — the joint product
+is the twelve virtue brush handles only. The (818) "do not fold without
+a ruling" hold is RELEASED for the scent line. **Traps:** posters write
+"EdT" (6 fragrance rows) but the maker sells only an EdP — fold EdT
+spellings into the EdP entry, no second fragrance entry; "Summer Break
+Soaps Co." (15 soap + 12 aftershave + 7 fragrance rows) is poster
+styling, legal-name check unpinned (826); wyze0ne's pre-launch "Steady
+tester A/B" strings (Jul–Sep 2025) leave the A-vs-B outcome unpinned
+(824); bath soap + EdP sell-out dates unpinned (825). **(821):** Boyd
+is the SECOND county-derived handle name (Banner County being the
+first): Boyd County, Nebraska is real (seat Butte, organized Aug 1,
+1891, named for Gov. James E. Boyd). SBS Boyd is Wayback-only (first
+batch, 2020-11-12), no entry owed. Full evidence note:
+knowledge/work/c818_steady_brand_of_record_2026-12-16.txt.
 ---
 **Brand identity (established 2026-11-03, learner NWSC run):** Ogallala Bay Rum is a Nebraska-based bay-rum grooming company (Sharpologist, "The Rise of Bay Rum," 2016-06-15, updated 2020: the writer, a Kansan, "felt a kinship to the company, because it's based just up the road in Nebraska"; dataset: mpark6288 2025-12-23 "from Ogallala, Nebraska"; rocketk455 2018-04-05 calls it one of the "2 other shaving soap makers that I know of in my state"). Owner = **John** (first name only — Sharpologist's owner interview; B&B "John at Ogallala Bay Rum"). Origin: 2005, a gifted bottle of bay rum smelled "like turpentine," so John developed his own based on childhood memory; "By 2006, he had come up with what he thought was would become Ogallala Bay Rum Cologne" — **founded 2006** (corroborates the community's "founded in 2006," mpark6288 2026-10-25, now established). Full company by 2011; line then = 5 aftershave scents (also sold double-strength), 7 shaving and bath soaps, shaving sticks, accessories (later additions included Limes & Peppercorn, Sandalwood, Sage & Cedar, Sweet Orange, Lemongrass, bath bars, dog shampoo "Wiener Wash"); sold in 35 countries per Sharpologist. Signature = cobalt blue glass bottles; witch-hazel-forward aftershaves. Also styled "Ogallala Toiletry Company" in community text (B&B user listing — alias lead).
 **[catalog] Validators:** (1) brand group = "Ogallala Bay Rum" — merge the two overlapping registry groups `ogallala-bay-rum` (13 unverified entries) + `ogallala` (7 unverified entries) into ONE; canonical "Ogallala Bay Rum," "Ogallala" as shorthand alias. Attested misspellings: "Ogalalla", "Oglala". (2) The brand is established and (as far as 2026 dataset evidence shows) current — 2025–2026 community notes use its products routinely (mpark6288 2025–2026); no closure signal.
@@ -3817,3 +4048,22 @@ cluster to watch.
 - [[lineages/watches-catalog-6|Watches [catalog] (lineages 5)]]
 - [[lineages/769-still-open-trythatsoap-recheck-catalog-5|(769) STILL OPEN — TryThatSoap recheck [catalog] (lineages 4)]]
 - [[lineages/dataset-109|Dataset (lineages 89)]]
+- [[lineages/chh-cosmetics-germany-catalog|CHH Cosmetics (Germany) [catalog]]]
+- [[lineages/trowell-trowell-hk-catalog|Trowell (Trowell HK) [catalog]]]
+- [[lineages/razorock-founders-series-catalog|RazoRock Founder's Series [catalog]]]
+- [[lineages/watches-catalog-7|Watches [catalog] (lineages 6)]]
+- [[lineages/819-resolved-clearance-markdown-not-a-product-difference-catalog|(819) RESOLVED — clearance markdown, NOT a product difference [catalog]]]
+- [[lineages/collab-virtue-dataset-census-complete-catalog|Collab-virtue dataset census — COMPLETE [catalog]]]
+- [[lineages/watches-catalog-8|Watches [catalog] (lineages 7)]]
+- [[lineages/dataset-110|Dataset (lineages 90)]]
+- [[lineages/evidence-note|Evidence note]]
+- [[lineages/818-resolved|(818) RESOLVED]]
+- [[lineages/821-resolved-boyd-boyd-county-catalog|(821) RESOLVED — Boyd = Boyd County [catalog]]]
+- [[lineages/watches-catalog-9|Watches [catalog] (lineages 8)]]
+- [[lineages/dataset-111|Dataset (lineages 91)]]
+- [[lineages/evidence-note-2|Evidence note (lineages)]]
+- [[lineages/766-resolved-regional-split-not-a-global-end-of-sale-catalog|(766) RESOLVED — regional split, NOT a global end-of-sale [catalog]]]
+- [[lineages/watches-catalog-10|Watches [catalog] (lineages 9)]]
+- [[lineages/method-note-catalog|Method note [catalog]]]
+- [[lineages/dataset-112|Dataset (lineages 92)]]
+- [[lineages/evidence-note-3|Evidence note (lineages 2)]]
