@@ -685,6 +685,43 @@ first): Boyd County, Nebraska is real (seat Butte, organized Aug 1,
 1891, named for Gov. James E. Boyd). SBS Boyd is Wayback-only (first
 batch, 2020-11-12), no entry owed. Full evidence note:
 knowledge/work/c818_steady_brand_of_record_2026-12-16.txt.
+**ADDENDUM 2026-12-16 ~15:06 — (824) RESOLVED: tester A won, B is the
+brighter reject; (825) RESOLVED: EdP + shampoo-bar sell-out brackets
+pinned; (826) RESOLVED: "Summer Break Soaps Co." is mpark6288 styling
+[catalog]:** (824) The Steady tester pool is exactly THREE rows in the
+whole corpus, all wyze0ne — Jul 23, 2025 "tester B" (note verbatim:
+"the Steady scent option that was not chosen by the group which is the
+brighter of the two that were presented... I preferred this one by a
+slight margin"); Aug 23, 2025 "Steady Tester - Option B EdP"; Sep 12,
+2025 (community-shave day) final "Steady" soap + tester "A" fragrance.
+**Option A WON; Option B is the rejected, brighter variant** — B "was
+not chosen by the group" (firsthand) and A is the tester paired with
+the final product on launch-event day. Maker copy says nothing about
+A/B. **Catalog guidance:** fold tester-A strings into the final Steady
+entries (A IS the released scent); NEVER fold tester-B strings into
+the final EdP entry and never create a B entry (tester-only,
+never sold; 3 rows total). The note-level A-vs-B difference beyond
+"brighter" is unpinned; maker-side vote confirmation not found in text
+search (likely Discord/unindexed thread) — lead (839). (825) Sell-out
+brackets from the single Wayback capture of each page (all 2025-09-17):
+EdP SOLD OUT by Sep 17 ("available":false) → bracket (2025-08-16,
+2025-09-17]; bath soap IN STOCK Sep 17 ("available":true), sold out by
+2026-12-16 → bracket (2025-09-17, 2026-12-16]. **CORRECTION to the
+(818) run: the Steady scent line is FIVE products, not four — a Steady
+Shampoo Bar ($7.00) existed** (single capture 2025-09-17 17:50:36,
+"available":false, tags ["Shampoo","Steady"]) and is now DELISTED from
+the live store (contrast bath soap + EdP, which stay listed while sold
+out). **Catalog guidance:** a fifth Steady entry (shampoo bar) is owed
+on Wayback primary evidence; never fold shampoo-bar strings into the
+soap entry. Exact bath-soap sell-out date stays unpinned (only one
+capture exists) — lead (838). (826) "Summer Break Soaps Co." is
+mpark6288's poster styling ONLY (17 rows, product fields) — the
+full-corpus 63-row count is inflated by regex false positives
+("Soaps Coffee..." ×8 incl. the maker's own rows; "Soaps
+Courage/Compassion" virtue handles ×37). Maker site: vendor "Summer
+Break Soaps" on all 66 products, zero "Co." in any body/title/homepage.
+Fold "Co." strings into SBS entries; never a separate brand. Full
+evidence note: knowledge/work/c824_c825_c826_steady_testers_2026-12-16.txt.
 ---
 **Brand identity (established 2026-11-03, learner NWSC run):** Ogallala Bay Rum is a Nebraska-based bay-rum grooming company (Sharpologist, "The Rise of Bay Rum," 2016-06-15, updated 2020: the writer, a Kansan, "felt a kinship to the company, because it's based just up the road in Nebraska"; dataset: mpark6288 2025-12-23 "from Ogallala, Nebraska"; rocketk455 2018-04-05 calls it one of the "2 other shaving soap makers that I know of in my state"). Owner = **John** (first name only — Sharpologist's owner interview; B&B "John at Ogallala Bay Rum"). Origin: 2005, a gifted bottle of bay rum smelled "like turpentine," so John developed his own based on childhood memory; "By 2006, he had come up with what he thought was would become Ogallala Bay Rum Cologne" — **founded 2006** (corroborates the community's "founded in 2006," mpark6288 2026-10-25, now established). Full company by 2011; line then = 5 aftershave scents (also sold double-strength), 7 shaving and bath soaps, shaving sticks, accessories (later additions included Limes & Peppercorn, Sandalwood, Sage & Cedar, Sweet Orange, Lemongrass, bath bars, dog shampoo "Wiener Wash"); sold in 35 countries per Sharpologist. Signature = cobalt blue glass bottles; witch-hazel-forward aftershaves. Also styled "Ogallala Toiletry Company" in community text (B&B user listing — alias lead).
 **[catalog] Validators:** (1) brand group = "Ogallala Bay Rum" — merge the two overlapping registry groups `ogallala-bay-rum` (13 unverified entries) + `ogallala` (7 unverified entries) into ONE; canonical "Ogallala Bay Rum," "Ogallala" as shorthand alias. Attested misspellings: "Ogalalla", "Oglala". (2) The brand is established and (as far as 2026 dataset evidence shows) current — 2025–2026 community notes use its products routinely (mpark6288 2025–2026); no closure signal.
@@ -4067,3 +4104,14 @@ cluster to watch.
 - [[lineages/method-note-catalog|Method note [catalog]]]
 - [[lineages/dataset-112|Dataset (lineages 92)]]
 - [[lineages/evidence-note-3|Evidence note (lineages 2)]]
+- [[lineages/827-resolved|(827) RESOLVED]]
+- [[lineages/lazada-sg-channel-split-catalog|Lazada SG channel split [catalog]]]
+- [[lineages/watches-catalog-11|Watches [catalog] (lineages 10)]]
+- [[lineages/dataset-113|Dataset (lineages 93)]]
+- [[lineages/evidence-note-4|Evidence note (lineages 3)]]
+- [[lineages/824-resolved-tester-a-won-b-is-the-brighter-reject-catalog|(824) RESOLVED — tester A won, B is the brighter reject [catalog]]]
+- [[lineages/825-resolved-sell-out-brackets-pinned-catalog|(825) RESOLVED — sell-out brackets pinned [catalog]]]
+- [[lineages/826-resolved-summer-break-soaps-co-is-mpark6288-styling-catalog|(826) RESOLVED — "Summer Break Soaps Co." is mpark6288 styling [catalog]]]
+- [[lineages/watches-catalog-12|Watches [catalog] (lineages 11)]]
+- [[lineages/dataset-114|Dataset (lineages 94)]]
+- [[lineages/evidence-note-5|Evidence note (lineages 4)]]

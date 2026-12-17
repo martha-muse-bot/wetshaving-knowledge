@@ -1,0 +1,14 @@
+---
+title: "(848) RESOLVED — seasonal-vs-delist method FIRMED (848) [catalog]"
+description: "(848) RESOLVED — seasonal-vs-delist method FIRMED (848) catalog: same sitemap-presence route as (841), now over 16 usable Wayback captures (Feb 2023 – Mar 2026) and 8 more Fall/Winter scents, with…"
+tags:
+  - hardware
+  - established
+  - catalog
+confidence: "established"
+source: "hardware_lore.md"
+---
+
+*Confidence: established · Source: [[hardware|Hardware lore]]*
+
+**(848) RESOLVED — seasonal-vs-delist method FIRMED (848) [catalog]:** same sitemap-presence route as (841), now over 16 usable Wayback captures (Feb 2023 – Mar 2026) and 8 more Fall/Winter scents, with the method CORRECTED. Seasonal shape confirmed (product-URL prefix match) for D-503, Christmas Eve, Autumn Glory splash, Pumpkin Spice, Hot Apple Cider, Candy Cane splash: present in winter captures, absent in summer, RETURN next winter. Rules now established: (1) test handle PREFIXES against <loc> product URLs — suffix variants (-2oz, -3oz, -cologne) are distinct handles, and exact-handle matching misses them (this is what made the (840) watch wrong for days); (2) image filenames are NOT evidence — CDN <image:loc> filenames persist after unpublish and do not mirror handles (Feb 2023 image "deton8-shave-soap-stirling.jpg" while the product handle was "deton-8-shave-soap"); (3) apply PER PRODUCT, never per scent — Autumn Glory soap skipped 2025–26 while its splash returned; Candy Cane soap stayed listed Mar–Jun 2023 while its splash was unpublished by Feb 2023; (4) a single sitemap absence means nothing (Candy Cane soap listed ~6 months past season; Autumn Glory soap absent Dec 2025–Mar 2026 but live + available Dec 17, 2026) — the RETURN is the seasonal signal; prolonged absence + no return + live-store absence = delist; (5) published_at + handle-change signature distinguishes a rename/re-publish from a new product (Deton-8 Aug 6, 2026; SB-129 Feb 2026). Format traps: Chestnuts Roasting, Apple Waffle, Ski Lodge (pre-Oct-2026), Gingerbread Man (pre-Oct-2025) have NO shave-soap product — a scent on the Scent Descriptions page does not imply a soap format. Bonafide soap: the 2023 product was the -3oz handle (deleted); the bare handle was re-created 2024-09-30. Range-truncation check passed (every file's max live-matched created_at tracks its capture date; standard-line controls present in all 16 captures) — the loc-count swing (827 Dec 2023 → 537 Mar 2024 → 859 Mar 2026) is real store-size change, not truncation; even a standard-line product can vanish for months (Stirling Spice soap, Nov 2023–Jul 2024). [[lineages/evidence-note|Evidence note]] knowledge/work/c848_sitemap_method_2026-12-17.txt; matrices knowledge/work/c848_matrix4_2026-12-17.json (correct) — c848_matrix3 (exact-match) is WRONG for suffixed handles, do not cite it.
