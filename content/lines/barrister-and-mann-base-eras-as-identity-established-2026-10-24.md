@@ -7,9 +7,10 @@ tags:
   - catalog
 confidence: "established"
 source: "product_lines.md"
+learned: "2026-12-17"
 ---
 
-*Confidence: established · Source: [[lines|Product lines]]*
+*Confidence: established · Learned: 2026-12-17 · Source: [[lines|Product lines]]*
 
 **[catalog] [[lines/barrister-and-mann|Barrister and Mann]] — base eras as identity (established
 2026-10-24).** Posters routinely tag the base — "B&M Seville
@@ -24,7 +25,13 @@ Black Label** (original lines) → **Glissant** (2015; slicker) →
 launch scent; "a mix of the formula Glissante and the Reserve",
 LANOLIN-bearing; maker's Excelsior squiggle symbol on all Excelsior
 soaps except Vespers) → **Omnibus** (debut 2021-09-28 with Leviathan;
-replaced Reserve + Excelsior + Soft Heart; lanolin-free). Parallel
+replaced Reserve + Excelsior + Soft Heart; lanolin-free). **Beaudelaire
+full re-release Aug 15, 2016 [catalog]** (pre-orders shipped week of Aug 8; soap +
+aftershave; maker's July 2016 Insider newsletter — recorded in [[lineages|Lineages]] (867)
+run; added here per backlog (870), resolved 2026-12-17): CAUTION — this is a
+RE-release, not the debut; Daily Lather's standard-line table lists Beaudelaire
+first released Aug 2014, with Feb 2019 and Dec 2023 returns. Never cite Aug 15,
+2016 as the Beaudelaire launch; it dates the Glissant-era re-release. Parallel
 budget/vegan lines: **Latha** (lanolin-free, ~2015–2018; 790 dataset
 soap hits — its own scent lineup: Oceana, Taiga, Sandalwood etc.),
 **Tre Citta** (vegan base, 2016–2018 per maker: developed alongside

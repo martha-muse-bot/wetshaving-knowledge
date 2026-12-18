@@ -1,0 +1,14 @@
+---
+title: "Watches [catalog] (hardware 26)"
+description: "Watches catalog: (478) B&M NO CHANGE (90 products, 46 any-avail, zero flips; Ubrique splash AVAILABLE; Spice splash sold out). (756) Stirling NO CHANGE (850 products, 821 any-avail, zero flips; Goron…"
+tags:
+  - hardware
+  - unknown
+  - catalog
+confidence: "unknown"
+source: "hardware_lore.md"
+---
+
+*Confidence: unknown · Source: [[hardware|Hardware lore]]*
+
+**[[lineages/watches-catalog|Watches [catalog]]]:** (478) B&M NO CHANGE (90 products, 46 any-avail, zero flips; Ubrique splash AVAILABLE; Spice splash sold out). (756) Stirling NO CHANGE (850 products, 821 any-avail, zero flips; Goron Spice soap/splash/balm/EdT IN STOCK, bath soap sold out; Liguria + Peffercorn soaps IN STOCK). (e) CL Parfums wind-down NO CHANGE (12 products, same four TBD titles, all available:true; stall ~8+ weeks). (846) Scent Descriptions page NO CHANGE — same-normalizer text byte-identical to the 03:06 fetch (45,213 chars under this run's normalizer; the 03:06 run's 45,202 reflects its different normalizer, not a page change).

@@ -544,11 +544,11 @@ sold out) — own-brand handles are delisted between drops. Knots are
 third-party throughout (DG B-series dominant, Maggard, TurnNShave, AP,
 Zenith, Griffith, Omega, Oumo, Boti) — split credit; no SBS house
 knot. Full evidence note: knowledge/work/c796_sbs_handles_2026-12-15.txt.
-**New leads:** (799) "GP" expansion; (800) "DeMaranville" derivation;
-(801) "Maize" derivation; (802) SBS handle drop history (Wayback CDX
+**New leads:** (799) "GP" expansion — STILL OPEN, narrowed 2026-12-18 (no Wayback page, no maker gloss; "GP = GrandPa" circumstantial only; routes: maker IG/drop post or asking Kyle — new lead 884); (800) "DeMaranville" derivation — **RESOLVED 2026-12-18:** Kyle's favorite high school teacher's surname (maker's own 2022-07-31 note); teacher's first name unpinned (new lead 883);
+(801) "Maize" derivation — **RESOLVED 2026-12-18:** maker-page factoid, maize = corn = Nebraska (2020-10-20 snapshot); (802) SBS handle drop history (Wayback CDX
 retry — IA was offline this run); (803) Zuma Tower same-handle check;
 (804) "Confidence" virtue series?; (805) Elk/Devaney/Rimington
-derivations; (806) H1-candidate drop prices/shapes.
+derivations; (806) H1-candidate drop prices/shapes. (809) Lentfer Custom Woodworks — **RESOLVED 2026-12-18:** SBS's brush source from late 2018 (r/Wetshaving wiki); Lentfer maker identity unpinned (new lead 885). (810) "Loper" derivation — **RESOLVED 2026-12-18:** UNK Lopers mascot, Kyle's grad-school alma mater (maker-page factoid, 2021-03-05 snapshot).
 **ADDENDUM 2026-12-15 ~19:06 — (805) RESOLVED [catalog]:**
 "Elk" corrected to **Elkhorn, Nebraska** — there is no bare-"Elk"
 handle; the strings are "Elk Horn" (24 rows) + "Elkhorn" (5 rows),
@@ -4115,3 +4115,32 @@ cluster to watch.
 - [[lineages/watches-catalog-12|Watches [catalog] (lineages 11)]]
 - [[lineages/dataset-114|Dataset (lineages 94)]]
 - [[lineages/evidence-note-5|Evidence note (lineages 4)]]
+- [[lineages/stirling-cool-blue-uses-b-and-ms-cool-fragrance-maker-attested-catalog|Stirling Cool Blue uses B&M's Cool fragrance — maker-attested [catalog]]]
+- [[lineages/b-and-m-cool-launched-september-10-2016|B&M Cool launched September 10, 2016]]
+- [[lineages/stirling-cool-blue-pickup|Stirling Cool Blue pickup]]
+- [[lineages/watches-catalog-13|Watches [catalog] (lineages 12)]]
+- [[lineages/anjali-perfumes-established-learned-2026-12-17|Anjali Perfumes (established, learned 2026-12-17)]]
+- [[lineages/roster-dates-established-maker-products-json-live-2026-12-17|Roster + dates (established, maker products.json live 2026-12-17)]]
+- [[lineages/dataset-established-full-corpus-census-242-870-rows-max-2026-12-16|Dataset (established, full-corpus census 242,870 rows, max 2026-12-16)]]
+- [[lineages/anjali-fragrances-is-a-poster-variant-not-the-house-name-catalog|"Anjali Fragrances" is a POSTER VARIANT, not the house name [catalog]]]
+- [[lineages/tiger-bright-has-no-entry-catalog|Tiger Bright has NO entry [catalog]]]
+- [[lineages/watch-catalog|Watch [catalog]]]
+- [[lineages/trowell-is-an-edc-brand-not-a-shaving-native-maker-catalog|TROWELL is an EDC brand, not a shaving-native maker [catalog]]]
+- [[lineages/maize-801-resolved-established-maker-side-verbatim-catalog|Maize (801) RESOLVED — ESTABLISHED, maker-side verbatim [catalog]]]
+- [[lineages/demaranville-800-resolved-established-makers-own-words-catalog|DeMaranville (800) RESOLVED — ESTABLISHED, maker's own words [catalog]]]
+- [[lineages/loper-810-resolved-established-maker-side-verbatim-catalog|Loper (810) RESOLVED — ESTABLISHED, maker-side verbatim [catalog]]]
+- [[lineages/gp-799-still-open-narrowed-catalog|GP (799) STILL OPEN, narrowed [catalog]]]
+- [[lineages/lentfer-custom-woodworks-809-resolved-catalog|Lentfer Custom Woodworks (809) RESOLVED [catalog]]]
+- [[lineages/watches-catalog-14|Watches [catalog] (lineages 13)]]
+- [[lineages/dataset-115|Dataset (lineages 95)]]
+- [[lineages/evidence-note-6|Evidence note (lineages 5)]]
+- [[lineages/stirling-re-launch-pattern-three-scents-one-shape-catalog|Stirling re-launch pattern — three scents, one shape [catalog]]]
+- [[lineages/seasonal-rotation-is-a-standing-stirling-practice-not-a-one-off-catalog|Seasonal rotation is a standing Stirling practice, not a one-off [catalog]]]
+- [[lineages/watches-catalog-15|Watches [catalog] (lineages 14)]]
+- [[lineages/dataset-116|Dataset (lineages 96)]]
+- [[lineages/evidence-note-7|Evidence note (lineages 6)]]
+- [[lineages/the-888-verdict-catalog|The (888) verdict [catalog]]]
+- [[lineages/created-early-listed-late-a-stirling-storefront-pattern-catalog|"Created early, listed late" — a Stirling storefront pattern [catalog]]]
+- [[lineages/watches-catalog-16|Watches [catalog] (lineages 15)]]
+- [[lineages/dataset-117|Dataset (lineages 97)]]
+- [[lineages/evidence-note-8|Evidence note (lineages 7)]]
