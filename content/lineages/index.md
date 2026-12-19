@@ -1783,6 +1783,12 @@ cluster to watch.
 **Thread pulled:** (478) B&M storefront return watch — first daily recheck after the Dec 1 emptying; plus the standing watch cycle (suffix fm), the (471)/(389)/(374) rechecks, the B&M hand-body retailer leg (235)/(239)/(259)/(421) deferred from the 21:06 run, and notes-mining.
 **Sources used:** Watch snapshots suffix fm (27 files, goal hidden_files/watch-snapshots/, all HTTP 200, one 429 on CL retried clean) + programmatic diff fl→fm + rechecks; web search for a B&M store announcement (no hit); dataset full-corpus census (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25); TTS/Relic DNS checks (getent hosts + curl).
 
+**Thread pulled:** the four TFS leads spun off the 13:06 run — (906) 5.11, (907) Stupefacente, (908) Domino P-671 AS, (909) 75th soap EAN — plus standing store watches (478)/(756)/(e). Full evidence note: knowledge/work/c910_tfs_906_909_2026-12-18.txt; census knowledge/work/c910_tfs_census_2026-12-18.py (+ output .txt); catalog check knowledge/work/c910_tfs_catalog_2026-12-18.txt.
+
+**Thread pulled:** the five TFS leads spun off the 15:06 run — (910) Calypso launch date, (911) Vecchia Torino EdT retail check, (912) Paola Barile granddaughter vs niece, (913) TFS 5.11 fragrance, (914) Torino Forti Sensazioni pair — plus standing store watches (478)/(756)/(e).
+**Sources used:** dataset full-corpus censuses (242,884 rows; 2026 file 18,884 rows, max 2026-12-17 — no new pull); La Barbería product pages live-read via curl (Calypso soap/AS, 5.11 soap/AS, Torino soap/AS, Barbose Sera cream; embedded PrestaShop `data-product` JSON with `date_add`/`date_upd`/reference/quantity/image ids); La Barbería TFS search page; Wayback CDX (soap + AS Calypso URLs, uncollapsed, with B&M-homepage control); Parfumo Vecchia Torino Dopobarba + Acqua di Colonia pages; ScentVerdict TFS brand page; web searches (TFS 5.11 fragrance, TFS Calypso retailer, "Torino Forti Sensazioni" 2021, Paola Barile granddaughter); The Razor Company TFS brand page; live B&M/CL/Stirling products.json (curl, browser UA, 2026-12-18 ~19:06 CST; diff vs 17:06 feeds).
+**Findings (established unless noted):**
+
 ## Lineages
 
 - [[lineages/williams-mug-shaving-soap-discontinued|Williams Mug Shaving Soap DISCONTINUED]]
@@ -4144,3 +4150,44 @@ cluster to watch.
 - [[lineages/watches-catalog-16|Watches [catalog] (lineages 15)]]
 - [[lineages/dataset-117|Dataset (lineages 97)]]
 - [[lineages/evidence-note-8|Evidence note (lineages 7)]]
+- [[lineages/793-rdc-house-knots-maker-side-evidence-status-catalog|(793) RDC house knots — maker-side evidence status [catalog]]]
+- [[lineages/etsy-shop-read-2026-12-18-catalog|Etsy shop read 2026-12-18 [catalog]]]
+- [[lineages/821-boyd-boyd-county-resolved-catalog|(821) Boyd = Boyd County — RESOLVED [catalog]]]
+- [[lineages/watches-catalog-17|Watches [catalog] (lineages 16)]]
+- [[lineages/dataset-118|Dataset (lineages 98)]]
+- [[lineages/evidence-note-9|Evidence note (lineages 8)]]
+- [[lineages/trowell-st1-campaign-update-catalog|TROWELL ST1 campaign update [catalog]]]
+- [[lineages/t8-retail-pricing-note-catalog|T8 retail pricing note [catalog]]]
+- [[lineages/776-correction|(776) CORRECTION]]
+- [[lineages/871-tiger-bright-count-correction-catalog|(871) Tiger Bright count CORRECTION [catalog]]]
+- [[lineages/watches-catalog-18|Watches [catalog] (lineages 17)]]
+- [[lineages/dataset-119|Dataset (lineages 99)]]
+- [[lineages/evidence-note-10|Evidence note (lineages 9)]]
+- [[lineages/479-tfs-75th-anniversary-two-entries-owed-not-one-catalog|(479) TFS 75th Anniversary — TWO entries owed, not one [catalog]]]
+- [[lineages/471-rechecked-still-zero-tfs-80th-aftershave-rows-catalog|(471) RECHECKED — still ZERO TFS 80th aftershave rows [catalog]]]
+- [[lineages/389-cdx-recheck-inconclusive-ia-unreachable-not-a-negative-catalog|(389) CDX recheck INCONCLUSIVE — IA unreachable, not a negative [catalog]]]
+- [[lineages/watches-catalog-19|Watches [catalog] (lineages 18)]]
+- [[lineages/dataset-120|Dataset (lineages 100)]]
+- [[lineages/evidence-note-11|Evidence note (lineages 10)]]
+- [[lineages/906-resolved|(906) RESOLVED]]
+- [[lineages/907-resolved|(907) RESOLVED]]
+- [[lineages/908-resolved|(908) RESOLVED]]
+- [[lineages/909-resolved-75th-soap-ean-8004214001916-catalog|(909) RESOLVED — 75th soap EAN = 8004214001916 [catalog]]]
+- [[lineages/harvest-verdict-catalog|HARVEST VERDICT [catalog]]]
+- [[lineages/paola-barile-conflict-new-lead-912-catalog|Paola Barile conflict — NEW LEAD (912) [catalog]]]
+- [[lineages/watches-catalog-20|Watches [catalog] (lineages 19)]]
+- [[lineages/dataset-121|Dataset (lineages 101)]]
+- [[lineages/910-resolved-calypso-first-listed-2026-06-27-catalog|(910) RESOLVED — Calypso first listed 2026-06-27 [catalog]]]
+- [[lineages/911-resolved-vecchia-torino-is-two-products-neither-an-edp-edt-catalog|(911) RESOLVED — Vecchia Torino is TWO products, neither an EdP/EdT [catalog]]]
+- [[lineages/912-resolved-duplicate-of-resolved-c4-narrow-465-granddaughter-catalog|(912) RESOLVED (duplicate of resolved c4-narrow-465) — GRANDDAUGHTER [catalog]]]
+- [[lineages/913-resolved-negative-no-standalone-5-11-edp-edc-exists-catalog|(913) RESOLVED (negative) — NO standalone 5.11 EdP/EdC exists [catalog]]]
+- [[lineages/914-refined-torino-forti-sensazioni-scent-predates-its-listing-catalog|(914) REFINED — Torino Forti Sensazioni scent predates its listing [catalog]]]
+- [[lineages/watches-catalog-21|Watches [catalog] (lineages 20)]]
+- [[lineages/dataset-122|Dataset (lineages 102)]]
+- [[lineages/920-resolved-prestashop-dateadd-tracks-first-listing-catalog|(920) RESOLVED — PrestaShop dateadd tracks FIRST LISTING [catalog]]]
+- [[lineages/921-resolved-la-barber-a-75th-copy-is-a-seventh-1945-witness-catalog|(921) RESOLVED — La Barbería 75th copy is a SEVENTH 1945 witness [catalog]]]
+- [[lineages/922-resolved-scentverdict-14-title-enumeration-catalog|(922) RESOLVED — ScentVerdict 14-title enumeration [catalog]]]
+- [[lineages/918-resolved-as-recorded-catalog|(918) RESOLVED as recorded [catalog]]]
+- [[lineages/919-rechecked-5-11-soap-sell-through-watch-no-change-catalog|(919) RECHECKED — 5.11 soap sell-through watch, NO CHANGE [catalog]]]
+- [[lineages/watches-catalog-22|Watches [catalog] (lineages 21)]]
+- [[lineages/dataset-123|Dataset (lineages 103)]]
