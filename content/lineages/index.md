@@ -548,7 +548,7 @@ knot. Full evidence note: knowledge/work/c796_sbs_handles_2026-12-15.txt.
 (801) "Maize" derivation — **RESOLVED 2026-12-18:** maker-page factoid, maize = corn = Nebraska (2020-10-20 snapshot); (802) SBS handle drop history (Wayback CDX
 retry — IA was offline this run); (803) Zuma Tower same-handle check;
 (804) "Confidence" virtue series?; (805) Elk/Devaney/Rimington
-derivations; (806) H1-candidate drop prices/shapes. (809) Lentfer Custom Woodworks — **RESOLVED 2026-12-18:** SBS's brush source from late 2018 (r/Wetshaving wiki); Lentfer maker identity unpinned (new lead 885). (810) "Loper" derivation — **RESOLVED 2026-12-18:** UNK Lopers mascot, Kyle's grad-school alma mater (maker-page factoid, 2021-03-05 snapshot).
+derivations; (806) H1-candidate drop prices/shapes. (809) Lentfer Custom Woodworks — **RESOLVED 2026-12-18:** SBS's brush source from late 2018 (r/Wetshaving wiki); Lentfer maker identity unpinned (new lead 885) — **NARROWED 2026-12-19:** IG handle @lentfer_woodworks found (tagged in Kyle's 2018-03-14 post), maker = Kyle's brother-in-law (firsthand note), maker site DNS-dead with zero Wayback snapshots; first name/location still unpinned (new lead 942). (810) "Loper" derivation — **RESOLVED 2026-12-18:** UNK Lopers mascot, Kyle's grad-school alma mater (maker-page factoid, 2021-03-05 snapshot).
 **ADDENDUM 2026-12-15 ~19:06 — (805) RESOLVED [catalog]:**
 "Elk" corrected to **Elkhorn, Nebraska** — there is no bare-"Elk"
 handle; the strings are "Elk Horn" (24 rows) + "Elkhorn" (5 rows),
@@ -4191,3 +4191,22 @@ cluster to watch.
 - [[lineages/919-rechecked-5-11-soap-sell-through-watch-no-change-catalog|(919) RECHECKED — 5.11 soap sell-through watch, NO CHANGE [catalog]]]
 - [[lineages/watches-catalog-22|Watches [catalog] (lineages 21)]]
 - [[lineages/dataset-123|Dataset (lineages 103)]]
+- [[lineages/lentfer-custom-woodworks-885|Lentfer Custom Woodworks (885)]]
+- [[lineages/watches-catalog-23|Watches [catalog] (lineages 22)]]
+- [[lineages/dataset-124|Dataset (lineages 104)]]
+- [[lineages/evidence-note-12|Evidence note (lineages 11)]]
+- [[lineages/776-777|(776)/(777)]]
+- [[lineages/watches-catalog-24|Watches [catalog] (lineages 23)]]
+- [[lineages/dataset-125|Dataset (lineages 105)]]
+- [[lineages/evidence-note-13|Evidence note (lineages 12)]]
+- [[lineages/389-still-open|(389) STILL OPEN]]
+- [[lineages/watches-catalog-25|Watches [catalog] (lineages 24)]]
+- [[lineages/evidence-note-14|Evidence note (lineages 13)]]
+- [[lineages/956-wall-persists-now-confirmed-from-two-environments-catalog|(956) WALL PERSISTS, now confirmed from TWO environments [catalog]]]
+- [[lineages/watches-catalog-26|Watches [catalog] (lineages 25)]]
+- [[lineages/dataset-126|Dataset (lineages 106)]]
+- [[lineages/evidence-note-15|Evidence note (lineages 14)]]
+- [[lineages/957-resolved|(957) RESOLVED]]
+- [[lineages/watches-catalog-27|Watches [catalog] (lineages 26)]]
+- [[lineages/dataset-127|Dataset (lineages 107)]]
+- [[lineages/evidence-note-16|Evidence note (lineages 15)]]

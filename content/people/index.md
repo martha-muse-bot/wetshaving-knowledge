@@ -71,6 +71,7 @@ prolific posters whose shorthand the community adopts.)
 - [[people/rocketk455-u-rocketk455-summer-break-soaps-maker|Rocketk455 (u/Rocketk455) — Summer Break Soaps (maker)]]
 - [[people/addendum-2026-12-15-kyle-april-kearney-educators-catalog|ADDENDUM 2026-12-15 — Kyle + April, Kearney, educators [catalog]]]
 - [[people/addendum-2026-12-18-kyles-grad-school-handle-namings-catalog|ADDENDUM 2026-12-18 — Kyle's grad school + handle namings [catalog]]]
+- [[people/addendum-2026-12-19-kyles-brother-in-law-is-the-lentfer-maker-catalog|ADDENDUM 2026-12-19 — Kyle's brother-in-law is the Lentfer maker [catalog]]]
 - [[people/jwoods23-u-jwoods23-lather-games-2021-rookie-of-the-year-winner|jwoods23 (u/jwoods23) — Lather Games 2021 Rookie of the Year winner]]
 - [[people/steelersroc86-u-steelersroc86|steelersroc86 (u/steelersroc86)]]
 - [[people/cocoforcocoapuffs-u-cocoforcocoapuffs|cocoforcocoapuffs (u/cocoforcocoapuffs)]]
