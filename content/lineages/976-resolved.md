@@ -1,0 +1,14 @@
+---
+title: "(976) RESOLVED"
+description: "(976) RESOLVED — the \"Caola export shaving cream\" is the Caola-branded Barbon Classic, export dress catalog: the whatsinmyjar \"Caola - Shaving Cream\" pack photo (read this run) shows a dark-green 85…"
+tags:
+  - lineages
+  - lead
+  - catalog
+confidence: "lead"
+source: "lineages.md"
+---
+
+*Confidence: lead · Source: [[lineages|Lineages]]*
+
+**(976) RESOLVED — the "Caola export shaving cream" is the Caola-branded Barbon Classic, export dress [catalog]:** the whatsinmyjar "Caola - Shaving Cream" pack photo (read this run) shows a dark-green 85 ml tube reading "Klorofilltartalmú habzó borotvakrém" (chlorophyll-containing foaming shaving cream) with the CAOLA oval logo and a "Shaving / BARBON / Cream" roundel, in a box carrying Romanian + Russian export text — the Barbon Classic cream in English-language export packaging, sold at US retail as [[aliases/caola-shaving-cream|"Caola Shaving Cream"]] ($8.50; Pasteur Pharmacy NYC / Shave A Buck per B&B 273653, 2013). B&B 617878 (2021) independently attests the barber/export name: "barbers are mostly using Hungarian Caola shaving cream". The "no Oakmoss" half of Lather and Razors' claim is LABEL-VERIFIED: the export tube's INCI (whatsinmyjar, from the pack) lists **Evernia furfuracea extract** (tree moss) and NO Evernia prunastri (oakmoss) — "very similar to Barbon but no oakmoss" is literally true, with the lichen swapped. The other half — domestic Barbon contains oakmoss — rests ONLY on Lather and Razors' follow-up post ("Both barbon and figaro creams contains oakmoss") and stays lead-grade (new lead 980: a domestic Barbon tube back-label read). malocchio's "another Caola cream... may be discontinued" is EXPLAINED, not a discontinuation: the export SKU is absent from caola.hu by design (domestic site lists Barbon/Figaró only) and is still retailed in the US; whether his photo showed this same tube stays lead-grade (photo unrecovered — B&B 403s curl, Wayback zero captures of the thread, text fetch drops the attachment URLs; live-browser read is the remaining route, new lead 981). TENSION recorded, not reconciled: the same poster's follow-up says "Caola cream now contains fragrances and oakmoss", contradicting the current label — interim formula, misstatement, or "Caola cream" = Barbon (new lead 982, folded into 980's label read). **Catalog:** distinct export SKU, brand of record Caola (retail/presentation name; tube also carries the Barbon roundel — record both marks), maker CAOLA Zrt.; NO entry owed (zero dataset strings — full-corpus "caola" = 4 rows only); future "Caola shaving cream" / "Caola export" strings get their OWN entry (e.g. `soap/caola-shaving-cream`), never folded into verified `soap/barbon-classic-shaving-cream` (retail name + formula both differ). Residual alternative: if a domestic Barbon label also carries furfuracea, the swap is a formula change over time, not a market split.

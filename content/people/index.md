@@ -202,3 +202,4 @@ prolific posters whose shorthand the community adopts.)
 - [[people/anjali-vandemark-catalog-established-learned-2026-12-17|Anjali Vandemark [catalog] — established, learned 2026-12-17]]
 - [[people/expoqeteer-catalog-established-learned-2026-12-17|expoqeteer [catalog] — established, learned 2026-12-17]]
 - [[people/red-lead-catalog|Red (lead) [catalog]]]
+- [[people/pierpaolo-cantone-catalog-established-learned-2026-12-20|Pierpaolo Cantone [catalog] — established, learned 2026-12-20]]
