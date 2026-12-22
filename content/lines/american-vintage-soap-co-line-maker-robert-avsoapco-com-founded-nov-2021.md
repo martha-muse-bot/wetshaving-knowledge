@@ -1,0 +1,14 @@
+---
+title: "American Vintage Soap Co. line (maker Robert, avsoapco.com; founded Nov 2021, closing Aug 2027"
+description: "American Vintage Soap Co. line (maker Robert, avsoapco.com; founded Nov 2021, closing Aug 2027 — see lineages.md) catalog: maker feed live 2026-12-21, 39 products, 11 scents, each tagged with the…"
+tags:
+  - lines
+  - lead
+  - catalog
+confidence: "lead"
+source: "product_lines.md"
+---
+
+*Confidence: lead · Source: [[lines|Product lines]]*
+
+**American Vintage Soap Co. line (maker Robert, avsoapco.com; founded Nov 2021, closing ~Aug 2027 — see [[lineages|Lineages]]) [catalog]:** maker feed live 2026-12-21, 39 products, 11 scents, each tagged with the maker's own "ACCORD" descriptor (the maker publishes no scent notes — the accord tag is the only maker-side scent description). Launch waves by Shopify created/published dates: core 7 scents created 2026-04-10/11, published 2026-05-07; Tonstrina + Ossuary created 2026-06-24, published 2026-07-14; Catalyst created 2026-08-15, published 2026-08-26; Codex XL bar created 2026-10-07, published 2026-11-24. Lineup (formats live): AETHERIUM — Mythical Blossom Accord (soap, aftershave, EDT, deodorant, XL bar); CITADEL — Radiant Rum Accord (soap, aftershave, EDT, deodorant; deo sold out); COLONY — Tempered Amber Accord (soap, aftershave, EDT; no deo/bar); HEIRLOOM — Hallowed Velvet Accord (soap, aftershave, EDT, deodorant, XL bar; bar sold out); HYDRUS — Exotic Aquatic Accord (soap, aftershave, deodorant; NO EDT); ICHORITE — Ethereal Violet Accord (soap, aftershave, EDT, deodorant); MERIDIAN — Golden Citrus Accord (soap, aftershave, EDT, deodorant; deo sold out); TONSTRINA — Sylvan Barbershop Accord (aftershave + EDT ONLY — the shaving soap is dataset-attested 2026-10-10 but absent from the live feed, delisted (2026-10-10, 2026-12-21], lead 996); OSSUARY — Scarlet Sandalwood Accord (soap, aftershave, EDT, deodorant); CATALYST — Arcane Iris Accord (soap, aftershave, EDT, deodorant; deo sold out); CODEX — no accord tag (XL soap bar ONLY, no shaving products). Format totals: 9 shaving soaps, 9 aftershaves, 9 EDTs (all available), 8 deodorants (5 available), 3 XL soap bars (1 available: Codex SPECIAL). Current prices (Dec 21, 2026 — read as liquidation pricing): soap $10 (compare $20), aftershave $10 (compare $17), EDT $25 (compare $32), deodorant $5 (compare $10), XL bar $5 (compare $10); Shave Dad paid $16 soap / $16 splash in June 2026. Tallow base; 4 oz / 142 g jars. **Delisted/LE, unpinned:** "Finale" shaving soap (igord 2026-05-21, 1 row; zero web attestation — lead 996: delisted launch scent vs LE vs rename). **Dataset weight:** only 4 of the 11 scents have any rows (Aetherium, Finale, Meridian, Tonstrina — all igord, all 2026); the other 7 are maker-listed only. The XL bars are bath bars (no dataset strings; if they ever get strings, P-27 bath-soap clause → skincare, not soap/).

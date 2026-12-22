@@ -1,0 +1,14 @@
+---
+title: "(1008) RESOLVED"
+description: "(1008) RESOLVED — Figaro NextGen is a real retail product, an additional foam variant, NOT a Classic replacement catalog: Figaro NextGen Shaving Foam 400 ml, aerosol, 3-in-1 (protection / efficacy /…"
+tags:
+  - lineages
+  - lead
+  - catalog
+confidence: "lead"
+source: "lineages.md"
+---
+
+*Confidence: lead · Source: [[lineages|Lineages]]*
+
+**(1008) RESOLVED — Figaro NextGen is a real retail product, an additional foam variant, NOT a Classic replacement [catalog]:** Figaro NextGen Shaving Foam 400 ml, aerosol, 3-in-1 (protection / efficacy / softness), shea butter key ingredient, Made in Italy — listed at Spanish retailer cuchilleriamoreno.com, €5.90, InStock (verbatim read 2026-12-22; page "Last Updated: 213 days ago" ≈ May 2026). Retailer copy: "the new generation of Figaro's classic formula, reformulated with triple action". INCI: Aqua, Triethanolamine, Palmitic Acid, Stearic Acid, Butane, Glycerin, Laureth-23, Propane, Isobutane, Parfum, Sodium Silicate, Sodium Lauryl Sulfate, Methylparaben, Butyrospermum Parkii Butter, Limonene, Citrus Aurantium Peel Oil — the house MilMil76 foam skeleton (same as the 2016 Argan foam per GeekHub firsthand review) with shea + citrus peel oil in place of argan oil: a variant on the house base, not a new base. **Replacement question: NO** — the same retailer lists Figaro Classic Shaving Foam 400 ml alongside it, same €5.90, InStock, and wiki-brand lists Classic, Aloe Vera, Next Gen and sensitive as concurrent variants. Retail-attested foam lineup: Classic, Argan (currently OutOfStock at Moreno), Menthol, Sensitive, NextGen (all 400 ml, €5.90 at Moreno); Aloe Vera attested ONLY by wiki-brand (AI-directory grade — lead). **Catalog:** NO entry exists for NextGen — or for ANY MilMil76 Figaro foam (Classic/Argan/Menthol/Sensitive also absent); dataset field-scoped census 2016–2026: ZERO genuine NextGen strings (the 9 "next gen" hits are merikus's 2023 "GEM - OCMMOC: The Next Generation" razor joke strings) and ZERO MilMil76 foam strings of any variant. No entry owed under the N-uses bar; validators should know the product exists for when strings land. **Launch bracket (lead-grade only):** listed by ~May 2026 (Moreno page date); makeup.es lists a shea-butter Figaro foam ("Figaro Shaving Foam Regular Shave", €2.89, brand page crawled 2026-03-13) that is very likely NextGen under Makeup's generic label — would push first listing to ≤ Mar 2026 (new lead 1012: confirm via product-page INCI/EAN). Exact launch unpinned; MilMil76's own site unreachable from this sandbox (milmil76.com/.it curl 000; new lead 1014: live-browser route). Distribution is thin: NextGen confirmed at Moreno only (+ makeup.es lead); Italian retailer spesasicura.com lists argan/classica/mentolo/sensitive but NO NextGen.

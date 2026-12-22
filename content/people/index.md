@@ -203,3 +203,5 @@ prolific posters whose shorthand the community adopts.)
 - [[people/expoqeteer-catalog-established-learned-2026-12-17|expoqeteer [catalog] — established, learned 2026-12-17]]
 - [[people/red-lead-catalog|Red (lead) [catalog]]]
 - [[people/pierpaolo-cantone-catalog-established-learned-2026-12-20|Pierpaolo Cantone [catalog] — established, learned 2026-12-20]]
+- [[people/robert-catalog-established-first-name-only-learned-2026-12-21|Robert [catalog] — established (first name only), learned 2026-12-21]]
+- [[people/addendum-2026-12-21-18-06-surname-hunt-farewell-narrow-catalog|Addendum 2026-12-21 18:06 (surname hunt + farewell narrow) [catalog]]]

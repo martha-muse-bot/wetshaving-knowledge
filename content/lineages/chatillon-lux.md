@@ -183,7 +183,7 @@ the DG collab soap/aftershave. **Yuzu/Rose/Patchouli partial pin
 (exoscythe, "Chatillon Lux YRP Post Shave Salve"); "CL Y/R/P" was
 common 2016 shorthand (348 Y/R/P hits) — cafleurebon's "(2018)"
 dates the EdT, not the scent. Both pins partially close backlog
-lead (g) (retired-Parfums run dates). New narrow leads: (e1)
+lead (g) (retired-Parfums run dates). [[aliases/new-narrow-leads|New narrow leads]]: (e1)
 Unconditional Surrender EdT retirement date (Wayback CDX bracket);
 (e2) Yuzu/Rose/Patchouli EdT launch date; (e3) Feb 2017 LE soap
 exact drop date / run size (maker announcement route); (e4) the
