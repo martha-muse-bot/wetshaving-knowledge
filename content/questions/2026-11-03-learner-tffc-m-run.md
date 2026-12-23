@@ -172,7 +172,7 @@ in [[hardware|Hardware lore]] + [[glossary|Glossary]]; "alum/Brass" metal notes 
 run: maker's lineup moved past the CB — Bison (aluminum, ~Dec 2023
 launch — corrected 2026-11-03),
 Overlander, KMOD experimental line all current on karveshaving.com
-(live 2026-11-03); CB lives on as heads/plates. [[aliases/new-narrow-leads|New narrow leads]]:
+(live 2026-11-03); CB lives on as heads/plates. [[hardware/new-narrow-leads|[[hardware/new-narrow-lead|New narrow lead]]s]]:
 (a) CB full-razor current availability (not on the homepage —
 collection page needed) — **RESOLVED 2026-11-03 (Karve post-CB run):
 OFF-SALE.** Maker homepage (live 2026-11-03) sells only complete Bison
