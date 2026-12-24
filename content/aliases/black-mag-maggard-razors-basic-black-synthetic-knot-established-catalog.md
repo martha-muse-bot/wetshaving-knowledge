@@ -1,0 +1,14 @@
+---
+title: "\"Black Mag\" = Maggard Razors' basic black synthetic knot, ESTABLISHED [catalog]"
+description: "\"Black Mag\" = Maggard Razors' basic black synthetic knot, ESTABLISHED catalog: 101 genuine brush-field rows / 4 authors, 2017–2020 — EavestheGiant 83 (WWBW Creamsicle/Dreamsicle 24/26mm + 2 Grizzly…"
+tags:
+  - aliases
+  - established
+  - catalog
+confidence: "established"
+source: "product_aliases.md"
+---
+
+*Confidence: established · Source: [[aliases|Product aliases]]*
+
+**"Black Mag" = Maggard Razors' basic black synthetic knot, ESTABLISHED [catalog]:** 101 genuine brush-field rows / 4 authors, 2017–2020 — EavestheGiant 83 (WWBW Creamsicle/Dreamsicle 24/26mm + 2 Grizzly Bay rows), ET_Torment 13 (Dogwood Lavaflow 28/30mm), Nex_renegade 2, wonkynonce 3. Three independent lines: (1) the author's own expansion — ET_Torment writes the same Lavaflow brush as "30mm Black Mag synth" AND "30mm black Maggard synth" (2019-01-17, 2019-01-30); wonkynonce's full form "Standard Black Maggard Synthetic" (2020) agrees; (2) Dogwood's maker page (dogwoodhandcrafts.com/brushes/, live 2026-12-23): "The ready-made knots are purchased from maggardrazors.com" — "Basic Synthetic" 22–30mm is Maggard's plain synthetic knot (image file Maggard-Razors-28mm-Synthetic-Brush-Knot); (3) geekhub.pl Maggard reviews (2016): Maggard's synthetic fiber is black-dyed Plissoft-type ("Angel Hair"); the 22mm bronze model is titled "Black Synthetic". greatblackowl's 2017-11-10 note ("I got the Black Mag in 22mm") is the loose-knot purchase; EavestheGiant's 2018-01-29 "I swapped the knot out" is the re-knot into his Creamsicle. **Fold rule:** "Black Mag" / "BlackMag" / "black Maggard synth" / "Black Maggard Synthetic" knot tokens fold to the Maggard basic synthetic knot family, size as attribute. **Catalog gap:** knot.json has verified Maggard B&W, SHD, 2-band and premium-boar knots but NO plain basic synthetic knot entry — `knot/maggard-razors-synthetic-knot` is OWED, with the four forms above as aliases. The existing `unverified/brush/dogwood-lavaflow-w-28mm-black-mag-synth` is a handle+knot composite: knot half folds to the Maggard synthetic knot, handle half stays Dogwood Lava Flow. WWBW Creamsicle/Dreamsicle "black mag" rows stay on the Creamsicle colourway entry with knot = Maggard black synthetic (attribute), per the (1069) rule. **CORRECTION to the 20:06 run section in [[hardware|Hardware lore]]:** "black mag 81 / 1 author" was EavestheGiant's WWBW-only count — the full census is 101 rows / 4 authors. **False-positive trap:** brokenjaw622's "[[hardware/dogwood-handcrafts|Dogwood Handcrafts]] Pink And Black Maggard 26mm SHD Fan" (15 rows, 2024–2026) — "Pink And Black" are the HANDLE colors and the knot is Maggard SHD Fan; "Black" there is never the knot. Never fold into Black Mag. Never read "Black Mag" as a WWBW or Dogwood house knot.
