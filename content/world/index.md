@@ -66,3 +66,8 @@ tags:
 - [[world/barrister-and-mann-storefront-still-emptied-catalog|Barrister and Mann storefront still emptied [catalog]]]
 - [[world/black-ship-marley-re-listed-hours-after-its-delist|Black Ship Marley re-listed hours after its delist]]
 - [[world/b-and-m-hand-body-retailer-leg-done|B&M hand-body retailer leg done]]
+- [[world/lather-games-2026-established-event-facts|Lather Games 2026 — ESTABLISHED event facts]]
+- [[world/judges-portal|Judges' portal]]
+- [[world/2025-champion|2025 champion]]
+- [[world/results-status|Results status]]
+- [[world/evidence-note|Evidence note (world)]]
