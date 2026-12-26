@@ -71,3 +71,5 @@ tags:
 - [[world/2025-champion|2025 champion]]
 - [[world/results-status|Results status]]
 - [[world/evidence-note|Evidence note (world)]]
+- [[world/results-status-2|Results status (world)]]
+- [[world/evidence-note-2|Evidence note (world 2)]]
